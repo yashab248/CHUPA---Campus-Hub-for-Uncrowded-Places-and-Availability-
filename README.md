@@ -1,6 +1,5 @@
 <div align="center">
-
-<img src="src/main/resources/chupa/web/assets/logo.png" alt="CHUPA logo" width="110">
+   
 <img src="src/main/resources/chupa/web/assets/chupaPhoto.png" alt="CHUPA logo" width="500" length="1000">
 
 # CHUPA
