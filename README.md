@@ -2,6 +2,7 @@
 
 <img src="src/main/resources/chupa/web/assets/logo.png" alt="CHUPA logo" width="110">
 
+
 # CHUPA
 
 ### Campus Hub for Uncrowded Places & Availability
