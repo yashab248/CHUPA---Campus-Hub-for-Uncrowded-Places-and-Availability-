@@ -1,0 +1,542 @@
+[
+  {
+    "name": "Blenz Coffee",
+    "id": "food-blenz-coffee",
+    "pdfPage": 1,
+    "file": "src/main/resources/chupa/web/assets/food-blenz-coffee.jpg",
+    "originalSize": [
+      1600,
+      1066
+    ]
+  },
+  {
+    "name": "Chef Hung Taiwanese Beef Noodle",
+    "id": "food-chef-hung-taiwanese-beef-noodle",
+    "pdfPage": 2,
+    "file": "src/main/resources/chupa/web/assets/food-chef-hung-taiwanese-beef-noodle.jpg",
+    "originalSize": [
+      1600,
+      1066
+    ]
+  },
+  {
+    "name": "Doughgirls",
+    "id": "food-doughgirls-comfort-kitchen-bakeshop",
+    "pdfPage": 2,
+    "file": "src/main/resources/chupa/web/assets/food-doughgirls-comfort-kitchen-bakeshop.jpg",
+    "originalSize": [
+      205,
+      246
+    ]
+  },
+  {
+    "name": "Freshii",
+    "id": "food-freshii",
+    "pdfPage": 3,
+    "file": "src/main/resources/chupa/web/assets/food-freshii.jpg",
+    "originalSize": [
+      533,
+      400
+    ]
+  },
+  {
+    "name": "Neptune Chinese Kitchen",
+    "id": "food-neptune-chinese-kitchen",
+    "pdfPage": 3,
+    "file": "src/main/resources/chupa/web/assets/food-neptune-chinese-kitchen.jpg",
+    "originalSize": [
+      2048,
+      1544
+    ]
+  },
+  {
+    "name": "Togo Sushi",
+    "id": "food-togo-sushi-wesbrook",
+    "pdfPage": 4,
+    "file": "src/main/resources/chupa/web/assets/food-togo-sushi-wesbrook.jpg",
+    "originalSize": [
+      284,
+      160
+    ]
+  },
+  {
+    "name": "Big Star Sandwich",
+    "id": "food-big-star-sandwich-wesbrook",
+    "pdfPage": 4,
+    "file": "src/main/resources/chupa/web/assets/food-big-star-sandwich-wesbrook.jpg",
+    "originalSize": [
+      1024,
+      693
+    ]
+  },
+  {
+    "name": "Sports Illustrated Clubhouse",
+    "id": "food-sports-illustrated-clubhouse",
+    "pdfPage": 5,
+    "file": "src/main/resources/chupa/web/assets/food-sports-illustrated-clubhouse.jpg",
+    "originalSize": [
+      404,
+      404
+    ]
+  },
+  {
+    "name": "ShareTea",
+    "id": "food-sharetea-wesbrook",
+    "pdfPage": 6,
+    "file": "src/main/resources/chupa/web/assets/food-sharetea-wesbrook.jpg",
+    "originalSize": [
+      2048,
+      1638
+    ]
+  },
+  {
+    "name": "Poke by Ryuu",
+    "id": "food-poke-by-ryuu",
+    "pdfPage": 7,
+    "file": "src/main/resources/chupa/web/assets/food-poke-by-ryuu.jpg",
+    "originalSize": [
+      1400,
+      1400
+    ]
+  },
+  {
+    "name": "Lucky’s Exotic Bodega",
+    "id": "food-lucky-s-exotic-bodega",
+    "pdfPage": 7,
+    "file": "src/main/resources/chupa/web/assets/food-lucky-s-exotic-bodega.jpg",
+    "originalSize": [
+      294,
+      220
+    ]
+  },
+  {
+    "name": "Ryuu Japanese Kitchen",
+    "id": "food-ryuu-japanese-kitchen",
+    "pdfPage": 8,
+    "file": "src/main/resources/chupa/web/assets/food-ryuu-japanese-kitchen.jpg",
+    "originalSize": [
+      348,
+      348
+    ]
+  },
+  {
+    "name": "Murchie’s Fine Tea & Coffee",
+    "id": "food-murchie-s-fine-tea-coffee-wesbrook",
+    "pdfPage": 8,
+    "file": "src/main/resources/chupa/web/assets/food-murchie-s-fine-tea-coffee-wesbrook.jpg",
+    "originalSize": [
+      120,
+      160
+    ]
+  },
+  {
+    "name": "Body Energy Club",
+    "id": "food-body-energy-club-ubc",
+    "pdfPage": 9,
+    "file": "src/main/resources/chupa/web/assets/food-body-energy-club-ubc.jpg",
+    "originalSize": [
+      289,
+      312
+    ]
+  },
+  {
+    "name": "Browns Crafthouse",
+    "id": "food-browns-crafthouse",
+    "pdfPage": 9,
+    "file": "src/main/resources/chupa/web/assets/food-browns-crafthouse.jpg",
+    "originalSize": [
+      289,
+      312
+    ]
+  },
+  {
+    "name": "Chipotle",
+    "id": "food-chipotle-ubc",
+    "pdfPage": 10,
+    "file": "src/main/resources/chupa/web/assets/food-chipotle-ubc.jpg",
+    "originalSize": [
+      289,
+      312
+    ]
+  },
+  {
+    "name": "Chachi’s Sandwiches",
+    "id": "food-chachi-s-sandwiches-ubc",
+    "pdfPage": 10,
+    "file": "src/main/resources/chupa/web/assets/food-chachi-s-sandwiches-ubc.jpg",
+    "originalSize": [
+      213,
+      160
+    ]
+  },
+  {
+    "name": "Chatime",
+    "id": "food-chatime-ubc",
+    "pdfPage": 10,
+    "file": "src/main/resources/chupa/web/assets/food-chatime-ubc.jpg",
+    "originalSize": [
+      275,
+      183
+    ]
+  },
+  {
+    "name": "DownLow Chicken Shack",
+    "id": "food-downlow-chicken-shack-ubc",
+    "pdfPage": 11,
+    "file": "src/main/resources/chupa/web/assets/food-downlow-chicken-shack-ubc.jpg",
+    "originalSize": [
+      480,
+      640
+    ]
+  },
+  {
+    "name": "Kinton Ramen",
+    "id": "food-kinton-ramen-ubc",
+    "pdfPage": 12,
+    "file": "src/main/resources/chupa/web/assets/food-kinton-ramen-ubc.jpg",
+    "originalSize": [
+      652,
+      469
+    ]
+  },
+  {
+    "name": "Nori Bento & Udon",
+    "id": "food-nori-bento-udon",
+    "pdfPage": 13,
+    "file": "src/main/resources/chupa/web/assets/food-nori-bento-udon.jpg",
+    "originalSize": [
+      550,
+      440
+    ]
+  },
+  {
+    "name": "Osmow’s Shawarma",
+    "id": "food-osmow-s-shawarma-ubc",
+    "pdfPage": 13,
+    "file": "src/main/resources/chupa/web/assets/food-osmow-s-shawarma-ubc.jpg",
+    "originalSize": [
+      739,
+      415
+    ]
+  },
+  {
+    "name": "Rain or Shine Ice Cream",
+    "id": "food-rain-or-shine-ice-cream-ubc",
+    "pdfPage": 14,
+    "file": "src/main/resources/chupa/web/assets/food-rain-or-shine-ice-cream-ubc.jpg",
+    "originalSize": [
+      120,
+      160
+    ]
+  },
+  {
+    "name": "Sesame",
+    "id": "food-sesame-ubc",
+    "pdfPage": 14,
+    "file": "src/main/resources/chupa/web/assets/food-sesame-ubc.jpg",
+    "originalSize": [
+      145,
+      156
+    ]
+  },
+  {
+    "name": "Steve’s Poké Bar",
+    "id": "food-steve-s-pok-bar-ubc",
+    "pdfPage": 14,
+    "file": "src/main/resources/chupa/web/assets/food-steve-s-pok-bar-ubc.jpg",
+    "originalSize": [
+      289,
+      312
+    ]
+  },
+  {
+    "name": "Uncle Fatih’s Pizza",
+    "id": "food-uncle-fatih-s-pizza-ubc",
+    "pdfPage": 15,
+    "file": "src/main/resources/chupa/web/assets/food-uncle-fatih-s-pizza-ubc.jpg",
+    "originalSize": [
+      547,
+      365
+    ]
+  },
+  {
+    "name": "Grand Noodle Emporium",
+    "id": "food-grand-noodle-emporium",
+    "pdfPage": 15,
+    "file": "src/main/resources/chupa/web/assets/food-grand-noodle-emporium.jpg",
+    "originalSize": [
+      1024,
+      720
+    ]
+  },
+  {
+    "name": "Honour Roll Sushi",
+    "id": "food-honour-roll-sushi",
+    "pdfPage": 16,
+    "file": "src/main/resources/chupa/web/assets/food-honour-roll-sushi.jpg",
+    "originalSize": [
+      318,
+      159
+    ]
+  },
+  {
+    "name": "Kyros Kitchen",
+    "id": "food-kyros-kitchen",
+    "pdfPage": 16,
+    "file": "src/main/resources/chupa/web/assets/food-kyros-kitchen.jpg",
+    "originalSize": [
+      387,
+      516
+    ]
+  },
+  {
+    "name": "The Delly",
+    "id": "food-the-delly",
+    "pdfPage": 17,
+    "file": "src/main/resources/chupa/web/assets/food-the-delly.jpg",
+    "originalSize": [
+      700,
+      438
+    ]
+  },
+  {
+    "name": "Seoul Hotdog",
+    "id": "food-seoul-hotdog",
+    "pdfPage": 17,
+    "file": "src/main/resources/chupa/web/assets/food-seoul-hotdog.jpg",
+    "originalSize": [
+      118,
+      160
+    ]
+  },
+  {
+    "name": "Presto",
+    "id": "food-presto-main-mall",
+    "pdfPage": 18,
+    "file": "src/main/resources/chupa/web/assets/food-presto-main-mall.jpg",
+    "originalSize": [
+      240,
+      160
+    ]
+  },
+  {
+    "name": "Tim Hortons (Forestry)",
+    "id": "food-tim-hortons-forestry",
+    "pdfPage": 18,
+    "file": "src/main/resources/chupa/web/assets/food-tim-hortons-forestry.jpg",
+    "originalSize": [
+      1024,
+      682
+    ]
+  },
+  {
+    "name": "Tim Hortons (North Parkade)",
+    "id": "food-tim-hortons-north-parkade",
+    "pdfPage": 18,
+    "file": "src/main/resources/chupa/web/assets/food-tim-hortons-north-parkade.jpg",
+    "originalSize": [
+      259,
+      194
+    ]
+  },
+  {
+    "name": "Tim Hortons (Sauder Building)",
+    "id": "food-tim-hortons-sauder",
+    "pdfPage": 19,
+    "file": "src/main/resources/chupa/web/assets/food-tim-hortons-sauder.jpg",
+    "originalSize": [
+      638,
+      480
+    ]
+  },
+  {
+    "name": "Triple O’s",
+    "id": "food-triple-o-s-ubc",
+    "pdfPage": 20,
+    "file": "src/main/resources/chupa/web/assets/food-triple-o-s-ubc.jpg",
+    "originalSize": [
+      1360,
+      901
+    ]
+  },
+  {
+    "name": "A&W",
+    "id": "food-a-w-university-village",
+    "pdfPage": 20,
+    "file": "src/main/resources/chupa/web/assets/food-a-w-university-village.jpg",
+    "originalSize": [
+      213,
+      160
+    ]
+  },
+  {
+    "name": "Beyond Plus",
+    "id": "food-beyond-plus",
+    "pdfPage": 21,
+    "file": "src/main/resources/chupa/web/assets/food-beyond-plus.jpg",
+    "originalSize": [
+      1200,
+      630
+    ]
+  },
+  {
+    "name": "Big Way Hot Pot",
+    "id": "food-big-way-hot-pot-ubc",
+    "pdfPage": 21,
+    "file": "src/main/resources/chupa/web/assets/food-big-way-hot-pot-ubc.jpg",
+    "originalSize": [
+      1275,
+      1020
+    ]
+  },
+  {
+    "name": "Burgers n Fries Forever",
+    "id": "food-burgers-n-fries-forever",
+    "pdfPage": 22,
+    "file": "src/main/resources/chupa/web/assets/food-burgers-n-fries-forever.jpg",
+    "originalSize": [
+      1360,
+      1020
+    ]
+  },
+  {
+    "name": "Chirpyhut Fried Chicken",
+    "id": "food-chirpyhut-fried-chicken-ubc",
+    "pdfPage": 23,
+    "file": "src/main/resources/chupa/web/assets/food-chirpyhut-fried-chicken-ubc.jpg",
+    "originalSize": [
+      1360,
+      1020
+    ]
+  },
+  {
+    "name": "Crab Hot Lau",
+    "id": "food-crab-hot-lau",
+    "pdfPage": 24,
+    "file": "src/main/resources/chupa/web/assets/food-crab-hot-lau.jpg",
+    "originalSize": [
+      1020,
+      1020
+    ]
+  },
+  {
+    "name": "Donair Town",
+    "id": "food-donair-town",
+    "pdfPage": 25,
+    "file": "src/main/resources/chupa/web/assets/food-donair-town.jpg",
+    "originalSize": [
+      455,
+      606
+    ]
+  },
+  {
+    "name": "McDonald’s",
+    "id": "food-mcdonald-s-university-village",
+    "pdfPage": 26,
+    "file": "src/main/resources/chupa/web/assets/food-mcdonald-s-university-village.jpg",
+    "originalSize": [
+      1360,
+      1020
+    ]
+  },
+  {
+    "name": "My Home Cuisine",
+    "id": "food-my-home-cuisine",
+    "pdfPage": 26,
+    "file": "src/main/resources/chupa/web/assets/food-my-home-cuisine.jpg",
+    "originalSize": [
+      1360,
+      909
+    ]
+  },
+  {
+    "name": "Only U Café",
+    "id": "food-only-u-caf",
+    "pdfPage": 27,
+    "file": "src/main/resources/chupa/web/assets/food-only-u-caf.jpg",
+    "originalSize": [
+      572,
+      429
+    ]
+  },
+  {
+    "name": "Pearl Fever Tea House",
+    "id": "food-pearl-fever-tea-house",
+    "pdfPage": 28,
+    "file": "src/main/resources/chupa/web/assets/food-pearl-fever-tea-house.jpg",
+    "originalSize": [
+      399,
+      501
+    ]
+  },
+  {
+    "name": "Pita Pit",
+    "id": "food-pita-pit-university-village",
+    "pdfPage": 28,
+    "file": "src/main/resources/chupa/web/assets/food-pita-pit-university-village.jpg",
+    "originalSize": [
+      1362,
+      647
+    ]
+  },
+  {
+    "name": "Pizza Garden",
+    "id": "food-pizza-garden-ubc",
+    "pdfPage": 29,
+    "file": "src/main/resources/chupa/web/assets/food-pizza-garden-ubc.jpg",
+    "originalSize": [
+      1360,
+      1020
+    ]
+  },
+  {
+    "name": "Sahel Persian Restaurant",
+    "id": "food-sahel-persian-restaurant",
+    "pdfPage": 29,
+    "file": "src/main/resources/chupa/web/assets/food-sahel-persian-restaurant.jpg",
+    "originalSize": [
+      1360,
+      766
+    ]
+  },
+  {
+    "name": "Subway",
+    "id": "food-subway-university-village",
+    "pdfPage": 30,
+    "file": "src/main/resources/chupa/web/assets/food-subway-university-village.jpg",
+    "originalSize": [
+      765,
+      1020
+    ]
+  },
+  {
+    "name": "Freshslice (Nest)",
+    "id": "food-freshslice-nest",
+    "pdfPage": 31,
+    "file": "src/main/resources/chupa/web/assets/food-freshslice-nest.jpg",
+    "originalSize": [
+      294,
+      220
+    ]
+  },
+  {
+    "name": "Freshslice (University Village)",
+    "id": "food-freshslice-village",
+    "pdfPage": 32,
+    "file": "src/main/resources/chupa/web/assets/food-freshslice-village.jpg",
+    "originalSize": [
+      765,
+      1020
+    ]
+  },
+  {
+    "name": "Ramen Danbo (UBC)",
+    "id": "food-ramen-danbo-ubc",
+    "pdfPage": 33,
+    "file": "src/main/resources/chupa/web/assets/food-ramen-danbo-ubc.jpg",
+    "originalSize": [
+      387,
+      516
+    ]
+  }
+]

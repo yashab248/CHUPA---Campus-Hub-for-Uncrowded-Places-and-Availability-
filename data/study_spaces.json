@@ -1,0 +1,5191 @@
+[
+  {
+    "id": "ikb-main-floor",
+    "name": "Irving K. Barber Learning Centre - Main Floor",
+    "building": "Irving K. Barber Learning Centre",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "HIGH",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "23:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "23:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "23:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "23:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "23:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "09:00",
+        "closes": "21:00"
+      },
+      "SUNDAY": {
+        "closed": false,
+        "opens": "09:00",
+        "closes": "21:00"
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": 49.2677,
+    "longitude": -123.2527,
+    "noiseLevel": "MODERATE",
+    "buildingCode": "IBLC",
+    "category": "LIBRARY",
+    "accessPolicy": "UBC_COMMUNITY",
+    "audience": [],
+    "features": [
+      "GROUP_ROOMS_BOOKABLE",
+      "CAFE_ON_SITE",
+      "24_7_IN_EXAM_PERIOD"
+    ],
+    "onSiteFood": [
+      "Ike's Cafe"
+    ],
+    "confidence": "SOURCED_BASE",
+    "coordsStatus": "APPROX",
+    "nearbyFood": [
+      {
+        "id": "stir-it-up",
+        "name": "Stir It Up Cafe",
+        "walkMinutes": 3
+      },
+      {
+        "id": "blue-chip-nest",
+        "name": "Blue Chip Cafe (AMS Nest)",
+        "walkMinutes": 3
+      },
+      {
+        "id": "loafe-sauder",
+        "name": "Loafe Cafe - Sauder",
+        "walkMinutes": 4
+      }
+    ]
+  },
+  {
+    "id": "ikb-reading-room",
+    "name": "Irving K. Barber Learning Centre - Reading Room",
+    "building": "Irving K. Barber Learning Centre",
+    "individualStudy": true,
+    "groupStudy": false,
+    "chargingOutlets": true,
+    "crowding": "MODERATE",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "10:00",
+        "closes": "18:00"
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": 49.2677,
+    "longitude": -123.2527,
+    "noiseLevel": "QUIET",
+    "buildingCode": "IBLC",
+    "category": "LIBRARY",
+    "accessPolicy": "UBC_COMMUNITY",
+    "audience": [],
+    "features": [
+      "QUIET_ZONE",
+      "NATURAL_LIGHT"
+    ],
+    "onSiteFood": [
+      "Ike's Cafe"
+    ],
+    "confidence": "SOURCED_BASE",
+    "coordsStatus": "APPROX",
+    "nearbyFood": [
+      {
+        "id": "stir-it-up",
+        "name": "Stir It Up Cafe",
+        "walkMinutes": 3
+      },
+      {
+        "id": "blue-chip-nest",
+        "name": "Blue Chip Cafe (AMS Nest)",
+        "walkMinutes": 3
+      },
+      {
+        "id": "loafe-sauder",
+        "name": "Loafe Cafe - Sauder",
+        "walkMinutes": 4
+      }
+    ]
+  },
+  {
+    "id": "koerner-quiet",
+    "name": "Koerner Library - Quiet Floors",
+    "building": "Koerner Library",
+    "individualStudy": true,
+    "groupStudy": false,
+    "chargingOutlets": true,
+    "crowding": "MODERATE",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "10:00",
+        "closes": "18:00"
+      },
+      "SUNDAY": {
+        "closed": false,
+        "opens": "10:00",
+        "closes": "18:00"
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": 49.2666,
+    "longitude": -123.2552,
+    "noiseLevel": "QUIET",
+    "buildingCode": "KOER",
+    "category": "LIBRARY",
+    "accessPolicy": "UBC_COMMUNITY",
+    "audience": [
+      "ARTS"
+    ],
+    "features": [
+      "QUIET_ZONE",
+      "PRINTING"
+    ],
+    "onSiteFood": [],
+    "confidence": "SOURCED_BASE",
+    "coordsStatus": "APPROX",
+    "nearbyFood": [
+      {
+        "id": "loafe-sauder",
+        "name": "Loafe Cafe - Sauder",
+        "walkMinutes": 3
+      }
+    ]
+  },
+  {
+    "id": "koerner-group",
+    "name": "Koerner Library - Group Study Rooms",
+    "building": "Koerner Library",
+    "individualStudy": false,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "HIGH",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "10:00",
+        "closes": "18:00"
+      },
+      "SUNDAY": {
+        "closed": false,
+        "opens": "10:00",
+        "closes": "18:00"
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": 49.2666,
+    "longitude": -123.2552,
+    "noiseLevel": "MODERATE",
+    "buildingCode": "KOER",
+    "category": "LIBRARY",
+    "accessPolicy": "UBC_COMMUNITY",
+    "audience": [
+      "ARTS"
+    ],
+    "features": [
+      "GROUP_ROOMS_BOOKABLE",
+      "PRINTING"
+    ],
+    "onSiteFood": [],
+    "confidence": "SOURCED_BASE",
+    "coordsStatus": "APPROX",
+    "nearbyFood": [
+      {
+        "id": "loafe-sauder",
+        "name": "Loafe Cafe - Sauder",
+        "walkMinutes": 3
+      }
+    ]
+  },
+  {
+    "id": "nest-study",
+    "name": "The Nest - Study Lounge",
+    "building": "AMS Student Nest",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "HIGH",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "09:00",
+        "closes": "20:00"
+      },
+      "SUNDAY": {
+        "closed": false,
+        "opens": "09:00",
+        "closes": "20:00"
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": 49.2669,
+    "longitude": -123.2493,
+    "noiseLevel": "LIVELY",
+    "buildingCode": "NEST",
+    "category": "STUDENT_UNION",
+    "accessPolicy": "OPEN",
+    "audience": [],
+    "features": [
+      "FOOD_NEARBY",
+      "BUSY_SOCIAL_HUB"
+    ],
+    "onSiteFood": [
+      "Blue Chip Cafe"
+    ],
+    "confidence": "SOURCED_BASE",
+    "coordsStatus": "APPROX",
+    "nearbyFood": [
+      {
+        "id": "blue-chip-nest",
+        "name": "Blue Chip Cafe (AMS Nest)",
+        "walkMinutes": 1
+      },
+      {
+        "id": "cafe-ami",
+        "name": "Cafe Ami (Brain Health)",
+        "walkMinutes": 4
+      }
+    ]
+  },
+  {
+    "id": "nest-pit",
+    "name": "The Nest - The Pit",
+    "building": "AMS Student Nest",
+    "individualStudy": false,
+    "groupStudy": true,
+    "chargingOutlets": false,
+    "crowding": "UNKNOWN",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "09:00",
+        "closes": "21:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "09:00",
+        "closes": "21:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "09:00",
+        "closes": "21:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "09:00",
+        "closes": "21:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "09:00",
+        "closes": "21:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "10:00",
+        "closes": "18:00"
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": 49.2669,
+    "longitude": -123.2493,
+    "noiseLevel": "LIVELY",
+    "buildingCode": "NEST",
+    "category": "STUDENT_UNION",
+    "accessPolicy": "OPEN",
+    "audience": [],
+    "features": [
+      "FOOD_NEARBY",
+      "BUSY_SOCIAL_HUB"
+    ],
+    "onSiteFood": [
+      "Blue Chip Cafe"
+    ],
+    "confidence": "SOURCED_BASE",
+    "coordsStatus": "APPROX",
+    "nearbyFood": [
+      {
+        "id": "blue-chip-nest",
+        "name": "Blue Chip Cafe (AMS Nest)",
+        "walkMinutes": 1
+      },
+      {
+        "id": "cafe-ami",
+        "name": "Cafe Ami (Brain Health)",
+        "walkMinutes": 4
+      }
+    ]
+  },
+  {
+    "id": "woodward-main",
+    "name": "Woodward Library - Main Reading Area",
+    "building": "Woodward Library",
+    "individualStudy": true,
+    "groupStudy": false,
+    "chargingOutlets": true,
+    "crowding": "LOW",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "10:00",
+        "closes": "18:00"
+      },
+      "SUNDAY": {
+        "closed": false,
+        "opens": "10:00",
+        "closes": "18:00"
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": 49.2646,
+    "longitude": -123.2459,
+    "noiseLevel": "QUIET",
+    "buildingCode": "WOOD",
+    "category": "LIBRARY",
+    "accessPolicy": "UBC_COMMUNITY",
+    "audience": [
+      "MEDICINE",
+      "SCIENCE"
+    ],
+    "features": [
+      "QUIET_ZONE",
+      "PRINTING"
+    ],
+    "onSiteFood": [],
+    "confidence": "SOURCED_BASE",
+    "coordsStatus": "APPROX",
+    "nearbyFood": [
+      {
+        "id": "cafe-ami",
+        "name": "Cafe Ami (Brain Health)",
+        "walkMinutes": 1
+      }
+    ]
+  },
+  {
+    "id": "woodward-group",
+    "name": "Woodward Library - Group Rooms",
+    "building": "Woodward Library",
+    "individualStudy": false,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "MODERATE",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "10:00",
+        "closes": "18:00"
+      },
+      "SUNDAY": {
+        "closed": false,
+        "opens": "10:00",
+        "closes": "18:00"
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": 49.2646,
+    "longitude": -123.2459,
+    "noiseLevel": "MODERATE",
+    "buildingCode": "WOOD",
+    "category": "LIBRARY",
+    "accessPolicy": "UBC_COMMUNITY",
+    "audience": [
+      "MEDICINE",
+      "SCIENCE"
+    ],
+    "features": [
+      "GROUP_ROOMS_BOOKABLE"
+    ],
+    "onSiteFood": [],
+    "confidence": "SOURCED_BASE",
+    "coordsStatus": "APPROX",
+    "nearbyFood": [
+      {
+        "id": "cafe-ami",
+        "name": "Cafe Ami (Brain Health)",
+        "walkMinutes": 1
+      }
+    ]
+  },
+  {
+    "id": "chapman-lc",
+    "name": "Chapman Learning Commons",
+    "building": "Irving K. Barber Learning Centre",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "MODERATE",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "10:00",
+        "closes": "18:00"
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": 49.2677,
+    "longitude": -123.2527,
+    "noiseLevel": "MODERATE",
+    "buildingCode": "IBLC",
+    "category": "LEARNING_COMMONS",
+    "accessPolicy": "UBC_COMMUNITY",
+    "audience": [],
+    "features": [
+      "TUTORING_NEARBY",
+      "GROUP_ROOMS_BOOKABLE"
+    ],
+    "onSiteFood": [
+      "Ike's Cafe"
+    ],
+    "confidence": "SOURCED_BASE",
+    "coordsStatus": "APPROX",
+    "nearbyFood": [
+      {
+        "id": "stir-it-up",
+        "name": "Stir It Up Cafe",
+        "walkMinutes": 3
+      },
+      {
+        "id": "blue-chip-nest",
+        "name": "Blue Chip Cafe (AMS Nest)",
+        "walkMinutes": 3
+      },
+      {
+        "id": "loafe-sauder",
+        "name": "Loafe Cafe - Sauder",
+        "walkMinutes": 4
+      }
+    ]
+  },
+  {
+    "id": "henry-angus-atrium",
+    "name": "Henry Angus Atrium",
+    "building": "Henry Angus Building",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "MODERATE",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "21:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "21:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "21:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "21:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "21:00"
+      },
+      "SATURDAY": {
+        "closed": true
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": 49.2649,
+    "longitude": -123.2534,
+    "noiseLevel": "MODERATE",
+    "buildingCode": "ANGU",
+    "category": "ACADEMIC_LOUNGE",
+    "accessPolicy": "OPEN",
+    "audience": [
+      "COMMERCE"
+    ],
+    "features": [
+      "CAFE_ON_SITE",
+      "NATURAL_LIGHT"
+    ],
+    "onSiteFood": [
+      "Loafe Cafe - Sauder"
+    ],
+    "confidence": "SOURCED_BASE",
+    "coordsStatus": "APPROX",
+    "nearbyFood": [
+      {
+        "id": "loafe-sauder",
+        "name": "Loafe Cafe - Sauder",
+        "walkMinutes": 1
+      }
+    ]
+  },
+  {
+    "id": "life-building-lounge",
+    "name": "Life Building Study Lounge",
+    "building": "Life Building",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "LOW",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "20:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "20:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "20:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "20:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "20:00"
+      },
+      "SATURDAY": {
+        "closed": true
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": 49.2625,
+    "longitude": -123.25,
+    "noiseLevel": "MODERATE",
+    "buildingCode": "LIFE",
+    "category": "ACADEMIC_LOUNGE",
+    "accessPolicy": "UBC_COMMUNITY",
+    "audience": [],
+    "features": [],
+    "onSiteFood": [],
+    "confidence": "SOURCED_BASE",
+    "coordsStatus": "APPROX",
+    "nearbyFood": []
+  },
+  {
+    "id": "macleod-lounge",
+    "name": "MacLeod Building Lounge",
+    "building": "MacLeod Building",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "LOW",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "22:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "22:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "22:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "22:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "22:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "09:00",
+        "closes": "17:00"
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": 49.2623,
+    "longitude": -123.25,
+    "noiseLevel": "MODERATE",
+    "buildingCode": "MCLD",
+    "category": "ACADEMIC_LOUNGE",
+    "accessPolicy": "UBC_COMMUNITY",
+    "audience": [
+      "ENGINEERING"
+    ],
+    "features": [],
+    "onSiteFood": [],
+    "confidence": "SOURCED_BASE",
+    "coordsStatus": "APPROX",
+    "nearbyFood": []
+  },
+  {
+    "id": "icics-commons",
+    "name": "CS Building Student Commons",
+    "building": "ICICS/CS Building",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "MODERATE",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "22:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "22:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "22:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "22:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "22:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "09:00",
+        "closes": "18:00"
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": 49.2611,
+    "longitude": -123.2488,
+    "noiseLevel": "MODERATE",
+    "buildingCode": "ICCS",
+    "category": "ACADEMIC_LOUNGE",
+    "accessPolicy": "UBC_COMMUNITY",
+    "audience": [
+      "COMPUTER_SCIENCE",
+      "ENGINEERING"
+    ],
+    "features": [],
+    "onSiteFood": [],
+    "confidence": "SOURCED_BASE",
+    "coordsStatus": "APPROX",
+    "nearbyFood": []
+  },
+  {
+    "id": "sauder-commons",
+    "name": "Sauder Learning Commons",
+    "building": "Henry Angus Building",
+    "individualStudy": false,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "UNKNOWN",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "21:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "21:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "21:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "21:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "21:00"
+      },
+      "SATURDAY": {
+        "closed": true
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": 49.2649,
+    "longitude": -123.2534,
+    "noiseLevel": "MODERATE",
+    "buildingCode": "ANGU",
+    "category": "LEARNING_COMMONS",
+    "accessPolicy": "UBC_COMMUNITY",
+    "audience": [
+      "COMMERCE"
+    ],
+    "features": [
+      "GROUP_ROOMS_BOOKABLE"
+    ],
+    "onSiteFood": [
+      "Loafe Cafe - Sauder"
+    ],
+    "confidence": "SOURCED_BASE",
+    "coordsStatus": "APPROX",
+    "nearbyFood": [
+      {
+        "id": "loafe-sauder",
+        "name": "Loafe Cafe - Sauder",
+        "walkMinutes": 1
+      }
+    ]
+  },
+  {
+    "id": "buchanan-lounge",
+    "name": "Buchanan Lounge",
+    "building": "Buchanan Building",
+    "individualStudy": true,
+    "groupStudy": false,
+    "chargingOutlets": false,
+    "crowding": "LOW",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "20:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "20:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "20:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "20:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "20:00"
+      },
+      "SATURDAY": {
+        "closed": true
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": false,
+    "crowdingTimestamp": null,
+    "latitude": 49.2697,
+    "longitude": -123.2546,
+    "noiseLevel": "QUIET",
+    "buildingCode": "BUCH",
+    "category": "ACADEMIC_LOUNGE",
+    "accessPolicy": "UBC_COMMUNITY",
+    "audience": [
+      "ARTS"
+    ],
+    "features": [],
+    "onSiteFood": [
+      "Stir It Up Cafe"
+    ],
+    "confidence": "SOURCED_BASE",
+    "coordsStatus": "APPROX",
+    "nearbyFood": [
+      {
+        "id": "stir-it-up",
+        "name": "Stir It Up Cafe",
+        "walkMinutes": 1
+      }
+    ]
+  },
+  {
+    "id": "kaiser-lounge",
+    "name": "Fred Kaiser Building Lounge",
+    "building": "Fred Kaiser Building",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": false,
+    "crowding": "LOW",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "20:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "20:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "20:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "20:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "20:00"
+      },
+      "SATURDAY": {
+        "closed": true
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": false,
+    "crowdingTimestamp": null,
+    "latitude": 49.262,
+    "longitude": -123.2491,
+    "noiseLevel": "MODERATE",
+    "buildingCode": "KAIS",
+    "category": "ACADEMIC_LOUNGE",
+    "accessPolicy": "UBC_COMMUNITY",
+    "audience": [
+      "ENGINEERING"
+    ],
+    "features": [],
+    "onSiteFood": [],
+    "confidence": "SOURCED_BASE",
+    "coordsStatus": "APPROX",
+    "nearbyFood": []
+  },
+  {
+    "id": "ikb-maa-library",
+    "name": "Music, Art & Architecture Library (IKB)",
+    "building": "Irving K. Barber Learning Centre",
+    "individualStudy": true,
+    "groupStudy": false,
+    "chargingOutlets": true,
+    "crowding": "MODERATE",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "22:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "22:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "22:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "22:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "22:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "09:00",
+        "closes": "21:00"
+      },
+      "SUNDAY": {
+        "closed": false,
+        "opens": "09:00",
+        "closes": "21:00"
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": 49.2678,
+    "longitude": -123.2526,
+    "noiseLevel": "QUIET",
+    "buildingCode": "IBLC",
+    "category": "LIBRARY",
+    "accessPolicy": "UBC_COMMUNITY",
+    "audience": [
+      "ARTS"
+    ],
+    "features": [
+      "QUIET_ZONE",
+      "PRINTING"
+    ],
+    "description": "Branch library for music, art and architecture inside IKB.",
+    "confidence": "ESTIMATED",
+    "coordsStatus": "APPROX",
+    "personalRating": null,
+    "vending": null,
+    "address": "1961 East Mall",
+    "nearbyFood": [
+      {
+        "id": "stir-it-up",
+        "name": "Stir It Up Cafe",
+        "walkMinutes": 3
+      },
+      {
+        "id": "blue-chip-nest",
+        "name": "Blue Chip Cafe (AMS Nest)",
+        "walkMinutes": 3
+      },
+      {
+        "id": "loafe-sauder",
+        "name": "Loafe Cafe - Sauder",
+        "walkMinutes": 4
+      }
+    ]
+  },
+  {
+    "id": "ikb-rare-books",
+    "name": "Rare Books & Special Collections / University Archives",
+    "building": "Irving K. Barber Learning Centre",
+    "individualStudy": true,
+    "groupStudy": false,
+    "chargingOutlets": false,
+    "crowding": "LOW",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "09:00",
+        "closes": "17:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "09:00",
+        "closes": "17:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "09:00",
+        "closes": "17:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "09:00",
+        "closes": "17:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "09:00",
+        "closes": "17:00"
+      },
+      "SATURDAY": {
+        "closed": true
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": 49.2676,
+    "longitude": -123.2526,
+    "noiseLevel": "QUIET",
+    "buildingCode": "IBLC",
+    "category": "ARCHIVE",
+    "accessPolicy": "UBC_COMMUNITY",
+    "audience": [],
+    "features": [
+      "QUIET_ZONE",
+      "SUPERVISED_READING_ROOM"
+    ],
+    "description": "Archival reading room. Materials are used on site, access may need an appointment.",
+    "confidence": "ESTIMATED",
+    "coordsStatus": "APPROX",
+    "personalRating": null,
+    "vending": null,
+    "address": "1961 East Mall",
+    "nearbyFood": [
+      {
+        "id": "blue-chip-nest",
+        "name": "Blue Chip Cafe (AMS Nest)",
+        "walkMinutes": 3
+      },
+      {
+        "id": "loafe-sauder",
+        "name": "Loafe Cafe - Sauder",
+        "walkMinutes": 4
+      },
+      {
+        "id": "stir-it-up",
+        "name": "Stir It Up Cafe",
+        "walkMinutes": 4
+      }
+    ]
+  },
+  {
+    "id": "allard-law-library",
+    "name": "Allard Law Library",
+    "building": "Allard Hall",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "MODERATE",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "21:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "21:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "21:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "21:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "18:00"
+      },
+      "SUNDAY": {
+        "closed": false,
+        "opens": "10:00",
+        "closes": "18:00"
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": 49.2701,
+    "longitude": -123.2527,
+    "noiseLevel": "QUIET",
+    "buildingCode": "ALRD",
+    "category": "LIBRARY",
+    "accessPolicy": "UBC_COMMUNITY",
+    "audience": [
+      "LAW"
+    ],
+    "features": [
+      "QUIET_ZONE",
+      "GROUP_ROOMS_BOOKABLE",
+      "AFTER_HOURS_UBCCARD"
+    ],
+    "description": "Law library inside Peter A. Allard School of Law. Holidays follow the Law Library hours.",
+    "confidence": "SOURCED",
+    "coordsStatus": "APPROX",
+    "personalRating": null,
+    "vending": null,
+    "address": "1822 East Mall",
+    "nearbyFood": [
+      {
+        "id": "stir-it-up",
+        "name": "Stir It Up Cafe",
+        "walkMinutes": 2
+      }
+    ]
+  },
+  {
+    "id": "allard-hall-atrium",
+    "name": "Allard Hall - Atrium & Student Commons",
+    "building": "Allard Hall",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "MODERATE",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "21:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "21:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "21:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "21:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "18:00"
+      },
+      "SUNDAY": {
+        "closed": false,
+        "opens": "10:00",
+        "closes": "18:00"
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": 49.2701,
+    "longitude": -123.2528,
+    "noiseLevel": "MODERATE",
+    "buildingCode": "ALRD",
+    "category": "ACADEMIC_LOUNGE",
+    "accessPolicy": "UBC_COMMUNITY",
+    "audience": [
+      "LAW"
+    ],
+    "features": [
+      "AFTER_HOURS_UBCCARD",
+      "NATURAL_LIGHT"
+    ],
+    "description": "Open common areas in Allard Hall. After 5 pm and on weekends entry is by UBCcard at the main entrances.",
+    "confidence": "SOURCED",
+    "coordsStatus": "APPROX",
+    "personalRating": null,
+    "vending": null,
+    "address": "1822 East Mall",
+    "nearbyFood": [
+      {
+        "id": "stir-it-up",
+        "name": "Stir It Up Cafe",
+        "walkMinutes": 2
+      }
+    ]
+  },
+  {
+    "id": "david-lam-library",
+    "name": "David Lam Management Research Library",
+    "building": "David Lam Management Research Centre",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "MODERATE",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "22:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "22:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "22:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "22:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "22:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "09:00",
+        "closes": "21:00"
+      },
+      "SUNDAY": {
+        "closed": false,
+        "opens": "09:00",
+        "closes": "21:00"
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": 49.2655,
+    "longitude": -123.2536,
+    "noiseLevel": "QUIET",
+    "buildingCode": "DLAM",
+    "category": "LIBRARY",
+    "accessPolicy": "UBC_COMMUNITY",
+    "audience": [
+      "COMMERCE"
+    ],
+    "features": [
+      "QUIET_ZONE",
+      "GROUP_ROOMS_BOOKABLE"
+    ],
+    "description": "Business and commerce collection used heavily by Sauder students.",
+    "confidence": "ESTIMATED",
+    "coordsStatus": "APPROX",
+    "personalRating": null,
+    "vending": null,
+    "address": "2033 Main Mall",
+    "nearbyFood": [
+      {
+        "id": "loafe-sauder",
+        "name": "Loafe Cafe - Sauder",
+        "walkMinutes": 1
+      }
+    ]
+  },
+  {
+    "id": "asian-library",
+    "name": "Asian Library",
+    "building": "Asian Centre",
+    "individualStudy": true,
+    "groupStudy": false,
+    "chargingOutlets": true,
+    "crowding": "LOW",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "09:00",
+        "closes": "17:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "09:00",
+        "closes": "17:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "09:00",
+        "closes": "17:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "09:00",
+        "closes": "17:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "09:00",
+        "closes": "17:00"
+      },
+      "SATURDAY": {
+        "closed": true
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": false,
+    "crowdingTimestamp": null,
+    "latitude": null,
+    "longitude": null,
+    "noiseLevel": "QUIET",
+    "buildingCode": "ACEN",
+    "category": "LIBRARY",
+    "accessPolicy": "UBC_COMMUNITY",
+    "audience": [
+      "ARTS"
+    ],
+    "features": [
+      "QUIET_ZONE"
+    ],
+    "description": "Specialist library for Asian languages, literature and culture.",
+    "confidence": "ESTIMATED",
+    "coordsStatus": "NEEDS_LOOKUP",
+    "personalRating": null,
+    "vending": null,
+    "address": "1871 West Mall",
+    "nearbyFood": []
+  },
+  {
+    "id": "xwi7xwa-library",
+    "name": "X̱wi7x̱wa Library",
+    "building": "First Nations House of Learning",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "LOW",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "09:00",
+        "closes": "17:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "09:00",
+        "closes": "17:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "09:00",
+        "closes": "17:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "09:00",
+        "closes": "17:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "09:00",
+        "closes": "17:00"
+      },
+      "SATURDAY": {
+        "closed": true
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": false,
+    "crowdingTimestamp": null,
+    "latitude": null,
+    "longitude": null,
+    "noiseLevel": "QUIET",
+    "buildingCode": "XWI",
+    "category": "LIBRARY",
+    "accessPolicy": "UBC_COMMUNITY",
+    "audience": [],
+    "features": [
+      "QUIET_ZONE",
+      "INDIGENOUS_COLLECTION"
+    ],
+    "description": "Library for Indigenous scholarship and collections.",
+    "confidence": "ESTIMATED",
+    "coordsStatus": "NEEDS_LOOKUP",
+    "personalRating": null,
+    "vending": null,
+    "address": "1985 West Mall",
+    "nearbyFood": []
+  },
+  {
+    "id": "education-library",
+    "name": "Education Library",
+    "building": "Neville Scarfe",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "LOW",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "22:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "22:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "22:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "22:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "22:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "09:00",
+        "closes": "21:00"
+      },
+      "SUNDAY": {
+        "closed": false,
+        "opens": "09:00",
+        "closes": "21:00"
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": null,
+    "longitude": null,
+    "noiseLevel": "QUIET",
+    "buildingCode": "SCRF",
+    "category": "LIBRARY",
+    "accessPolicy": "UBC_COMMUNITY",
+    "audience": [
+      "EDUCATION"
+    ],
+    "features": [
+      "QUIET_ZONE",
+      "GROUP_ROOMS_BOOKABLE"
+    ],
+    "description": "Library branch inside the Neville Scarfe building.",
+    "confidence": "ESTIMATED",
+    "coordsStatus": "NEEDS_LOOKUP",
+    "personalRating": null,
+    "vending": null,
+    "address": "2125 Main Mall",
+    "nearbyFood": []
+  },
+  {
+    "id": "parc-library",
+    "name": "Library PARC @ UBC",
+    "building": "Library PARC",
+    "individualStudy": true,
+    "groupStudy": false,
+    "chargingOutlets": true,
+    "crowding": "LOW",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "09:00",
+        "closes": "17:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "09:00",
+        "closes": "17:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "09:00",
+        "closes": "17:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "09:00",
+        "closes": "17:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "09:00",
+        "closes": "17:00"
+      },
+      "SATURDAY": {
+        "closed": true
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": false,
+    "crowdingTimestamp": null,
+    "latitude": null,
+    "longitude": null,
+    "noiseLevel": "QUIET",
+    "buildingCode": "PARC",
+    "category": "LIBRARY",
+    "accessPolicy": "UBC_COMMUNITY",
+    "audience": [],
+    "features": [
+      "QUIET_ZONE",
+      "OFF_THE_BEATEN_PATH"
+    ],
+    "description": "Off-centre library and storage site. Usually very quiet.",
+    "confidence": "ESTIMATED",
+    "coordsStatus": "NEEDS_LOOKUP",
+    "personalRating": null,
+    "vending": null,
+    "address": "6049 Nurseries Road",
+    "nearbyFood": []
+  },
+  {
+    "id": "irc-lounge",
+    "name": "P.A. Woodward Instructional Resources Centre (IRC)",
+    "building": "P.A. Woodward IRC",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "MODERATE",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": 49.2643,
+    "longitude": -123.2455,
+    "noiseLevel": "MODERATE",
+    "buildingCode": "IRC",
+    "category": "ACADEMIC_LOUNGE",
+    "accessPolicy": "UBC_COMMUNITY",
+    "audience": [
+      "MEDICINE",
+      "SCIENCE"
+    ],
+    "features": [
+      "LECTURE_HALL_CLUSTER"
+    ],
+    "description": "Lecture-hall building next to Woodward Library, with hallway and lounge seating.",
+    "confidence": "ESTIMATED",
+    "coordsStatus": "APPROX",
+    "personalRating": null,
+    "vending": null,
+    "address": "2194 Health Sciences Mall",
+    "nearbyFood": [
+      {
+        "id": "cafe-ami",
+        "name": "Cafe Ami (Brain Health)",
+        "walkMinutes": 1
+      }
+    ]
+  },
+  {
+    "id": "arts-student-centre",
+    "name": "Arts Student Centre",
+    "building": "Buchanan",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "MODERATE",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": 49.2698,
+    "longitude": -123.2548,
+    "noiseLevel": "MODERATE",
+    "buildingCode": "BUCH",
+    "category": "ACADEMIC_LOUNGE",
+    "accessPolicy": "UBC_COMMUNITY",
+    "audience": [
+      "ARTS"
+    ],
+    "features": [
+      "ARTS_STUDENTS_SPACE"
+    ],
+    "description": "Arts students' hub in the Buchanan complex.",
+    "confidence": "ESTIMATED",
+    "coordsStatus": "APPROX",
+    "personalRating": null,
+    "vending": null,
+    "address": "1866 Main Mall",
+    "nearbyFood": [
+      {
+        "id": "stir-it-up",
+        "name": "Stir It Up Cafe",
+        "walkMinutes": 1
+      }
+    ]
+  },
+  {
+    "id": "math-building-lounge",
+    "name": "Mathematics Building - Study Area",
+    "building": "Mathematics",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "MODERATE",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": false,
+    "crowdingTimestamp": null,
+    "latitude": null,
+    "longitude": null,
+    "noiseLevel": "MODERATE",
+    "buildingCode": "MATH",
+    "category": "ACADEMIC_LOUNGE",
+    "accessPolicy": "UBC_COMMUNITY",
+    "audience": [
+      "SCIENCE"
+    ],
+    "features": [
+      "WHITEBOARDS_LIKELY"
+    ],
+    "description": "Hallway and common seating in Math. Popular with math and stats students.",
+    "confidence": "ESTIMATED",
+    "coordsStatus": "NEEDS_LOOKUP",
+    "personalRating": null,
+    "vending": null,
+    "address": "1984 Mathematics Road",
+    "nearbyFood": []
+  },
+  {
+    "id": "math-annex-lounge",
+    "name": "Mathematics Annex - Study Area",
+    "building": "Mathematics Annex",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "LOW",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": false,
+    "crowdingTimestamp": null,
+    "latitude": null,
+    "longitude": null,
+    "noiseLevel": "MODERATE",
+    "buildingCode": "MATX",
+    "category": "ACADEMIC_LOUNGE",
+    "accessPolicy": "UBC_COMMUNITY",
+    "audience": [
+      "SCIENCE"
+    ],
+    "features": [],
+    "description": "Smaller annex next to Math.",
+    "confidence": "ESTIMATED",
+    "coordsStatus": "NEEDS_LOOKUP",
+    "personalRating": null,
+    "vending": null,
+    "address": "1986 Mathematics Road",
+    "nearbyFood": []
+  },
+  {
+    "id": "geography-lounge",
+    "name": "Geography Building - Study Area",
+    "building": "Geography",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "LOW",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": false,
+    "crowdingTimestamp": null,
+    "latitude": null,
+    "longitude": null,
+    "noiseLevel": "MODERATE",
+    "buildingCode": "GEOG",
+    "category": "ACADEMIC_LOUNGE",
+    "accessPolicy": "UBC_COMMUNITY",
+    "audience": [
+      "ARTS",
+      "SCIENCE"
+    ],
+    "features": [],
+    "description": "Common seating in the Geography building.",
+    "confidence": "ESTIMATED",
+    "coordsStatus": "NEEDS_LOOKUP",
+    "personalRating": null,
+    "vending": null,
+    "address": "1984 West Mall",
+    "nearbyFood": []
+  },
+  {
+    "id": "hennings-lounge",
+    "name": "Hennings Building - Study Area",
+    "building": "Hennings",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "MODERATE",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": false,
+    "crowdingTimestamp": null,
+    "latitude": null,
+    "longitude": null,
+    "noiseLevel": "MODERATE",
+    "buildingCode": "HENN",
+    "category": "ACADEMIC_LOUNGE",
+    "accessPolicy": "UBC_COMMUNITY",
+    "audience": [
+      "SCIENCE"
+    ],
+    "features": [
+      "WHITEBOARDS_LIKELY"
+    ],
+    "description": "Physics and astronomy building with hallway seating.",
+    "confidence": "ESTIMATED",
+    "coordsStatus": "NEEDS_LOOKUP",
+    "personalRating": null,
+    "vending": null,
+    "address": "6224 Agricultural Road",
+    "nearbyFood": []
+  },
+  {
+    "id": "hebb-lounge",
+    "name": "Hebb Building - Study Area",
+    "building": "Hebb",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "MODERATE",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": false,
+    "crowdingTimestamp": null,
+    "latitude": null,
+    "longitude": null,
+    "noiseLevel": "MODERATE",
+    "buildingCode": "HEBB",
+    "category": "ACADEMIC_LOUNGE",
+    "accessPolicy": "UBC_COMMUNITY",
+    "audience": [
+      "SCIENCE"
+    ],
+    "features": [],
+    "description": "Common seating in Hebb.",
+    "confidence": "ESTIMATED",
+    "coordsStatus": "NEEDS_LOOKUP",
+    "personalRating": null,
+    "vending": null,
+    "address": "2045 East Mall",
+    "nearbyFood": []
+  },
+  {
+    "id": "forestry-sciences-lounge",
+    "name": "Forest Sciences Centre - Atrium",
+    "building": "Forest Sciences Centre",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "LOW",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": null,
+    "longitude": null,
+    "noiseLevel": "QUIET",
+    "buildingCode": "FSC",
+    "category": "ACADEMIC_LOUNGE",
+    "accessPolicy": "UBC_COMMUNITY",
+    "audience": [
+      "FORESTRY"
+    ],
+    "features": [
+      "NATURAL_LIGHT",
+      "WOOD_ATRIUM"
+    ],
+    "description": "Large atrium for the Faculty of Forestry.",
+    "confidence": "ESTIMATED",
+    "coordsStatus": "NEEDS_LOOKUP",
+    "personalRating": null,
+    "vending": null,
+    "address": "2424 Main Mall",
+    "nearbyFood": []
+  },
+  {
+    "id": "chemistry-lounge",
+    "name": "Chemistry Building - Study Area",
+    "building": "Chemistry",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "MODERATE",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": false,
+    "crowdingTimestamp": null,
+    "latitude": null,
+    "longitude": null,
+    "noiseLevel": "MODERATE",
+    "buildingCode": "CHEM",
+    "category": "ACADEMIC_LOUNGE",
+    "accessPolicy": "UBC_COMMUNITY",
+    "audience": [
+      "SCIENCE"
+    ],
+    "features": [],
+    "description": "Seating around the Chemistry lecture halls.",
+    "confidence": "ESTIMATED",
+    "coordsStatus": "NEEDS_LOOKUP",
+    "personalRating": null,
+    "vending": null,
+    "address": "2036 Main Mall",
+    "nearbyFood": []
+  },
+  {
+    "id": "biological-sciences-lounge",
+    "name": "Biological Sciences - Study Area",
+    "building": "Biological Sciences",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "MODERATE",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": false,
+    "crowdingTimestamp": null,
+    "latitude": null,
+    "longitude": null,
+    "noiseLevel": "MODERATE",
+    "buildingCode": "BIOL",
+    "category": "ACADEMIC_LOUNGE",
+    "accessPolicy": "UBC_COMMUNITY",
+    "audience": [
+      "SCIENCE"
+    ],
+    "features": [],
+    "description": "Common seating in Biological Sciences.",
+    "confidence": "ESTIMATED",
+    "coordsStatus": "NEEDS_LOOKUP",
+    "personalRating": null,
+    "vending": null,
+    "address": "6270 University Boulevard",
+    "nearbyFood": []
+  },
+  {
+    "id": "esb-lounge",
+    "name": "Earth Sciences Building - Study Area",
+    "building": "Earth Sciences Building",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "LOW",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": false,
+    "crowdingTimestamp": null,
+    "latitude": null,
+    "longitude": null,
+    "noiseLevel": "MODERATE",
+    "buildingCode": "ESB",
+    "category": "ACADEMIC_LOUNGE",
+    "accessPolicy": "UBC_COMMUNITY",
+    "audience": [
+      "SCIENCE"
+    ],
+    "features": [],
+    "description": "Hallway seating near the ESB lecture halls.",
+    "confidence": "ESTIMATED",
+    "coordsStatus": "NEEDS_LOOKUP",
+    "personalRating": null,
+    "vending": null,
+    "address": "2207 Main Mall",
+    "nearbyFood": []
+  },
+  {
+    "id": "eos-lounge",
+    "name": "Earth and Ocean Sciences - Study Area",
+    "building": "Earth and Ocean Sciences",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "LOW",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": false,
+    "crowdingTimestamp": null,
+    "latitude": null,
+    "longitude": null,
+    "noiseLevel": "MODERATE",
+    "buildingCode": "EOS",
+    "category": "ACADEMIC_LOUNGE",
+    "accessPolicy": "UBC_COMMUNITY",
+    "audience": [
+      "SCIENCE"
+    ],
+    "features": [],
+    "description": "Common seating in EOS.",
+    "confidence": "ESTIMATED",
+    "coordsStatus": "NEEDS_LOOKUP",
+    "personalRating": null,
+    "vending": null,
+    "address": "6339 Stores Road",
+    "nearbyFood": []
+  },
+  {
+    "id": "lsc-atrium",
+    "name": "Life Sciences Centre - Atrium",
+    "building": "Life Sciences Centre",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "MODERATE",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": null,
+    "longitude": null,
+    "noiseLevel": "MODERATE",
+    "buildingCode": "LSC",
+    "category": "ACADEMIC_LOUNGE",
+    "accessPolicy": "UBC_COMMUNITY",
+    "audience": [
+      "SCIENCE",
+      "MEDICINE"
+    ],
+    "features": [
+      "CAFE_ON_SITE",
+      "NATURAL_LIGHT"
+    ],
+    "description": "Large atrium with a cafe nearby.",
+    "confidence": "ESTIMATED",
+    "coordsStatus": "NEEDS_LOOKUP",
+    "personalRating": null,
+    "vending": null,
+    "address": "2350 Health Sciences Mall",
+    "nearbyFood": [
+      {
+        "id": "perugia-caffe",
+        "name": "Perugia Italian Caffe",
+        "walkMinutes": 1
+      }
+    ]
+  },
+  {
+    "id": "macmillan-lounge",
+    "name": "MacMillan Building - Study Area",
+    "building": "MacMillan",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "LOW",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": false,
+    "crowdingTimestamp": null,
+    "latitude": null,
+    "longitude": null,
+    "noiseLevel": "MODERATE",
+    "buildingCode": "MCML",
+    "category": "ACADEMIC_LOUNGE",
+    "accessPolicy": "UBC_COMMUNITY",
+    "audience": [
+      "LAND_FOOD"
+    ],
+    "features": [
+      "CAFE_ON_SITE"
+    ],
+    "description": "Land and Food Systems building with Agora Eats nearby.",
+    "confidence": "ESTIMATED",
+    "coordsStatus": "NEEDS_LOOKUP",
+    "personalRating": null,
+    "vending": null,
+    "address": "2357 Main Mall",
+    "nearbyFood": [
+      {
+        "id": "agora-eats",
+        "name": "Agora Eats Cafe",
+        "walkMinutes": 1
+      }
+    ]
+  },
+  {
+    "id": "fnh-lounge",
+    "name": "Food, Nutrition and Health - Study Area",
+    "building": "Food, Nutrition and Health",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "LOW",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": false,
+    "crowdingTimestamp": null,
+    "latitude": null,
+    "longitude": null,
+    "noiseLevel": "MODERATE",
+    "buildingCode": "FNH",
+    "category": "ACADEMIC_LOUNGE",
+    "accessPolicy": "UBC_COMMUNITY",
+    "audience": [
+      "LAND_FOOD"
+    ],
+    "features": [],
+    "description": "Common seating in FNH.",
+    "confidence": "ESTIMATED",
+    "coordsStatus": "NEEDS_LOOKUP",
+    "personalRating": null,
+    "vending": null,
+    "address": "2205 East Mall",
+    "nearbyFood": []
+  },
+  {
+    "id": "anso-lounge",
+    "name": "Anthropology & Sociology - Study Area",
+    "building": "Anthropology and Sociology",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "LOW",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": false,
+    "crowdingTimestamp": null,
+    "latitude": null,
+    "longitude": null,
+    "noiseLevel": "MODERATE",
+    "buildingCode": "ANSO",
+    "category": "ACADEMIC_LOUNGE",
+    "accessPolicy": "UBC_COMMUNITY",
+    "audience": [
+      "ARTS"
+    ],
+    "features": [],
+    "description": "Common seating for Arts students.",
+    "confidence": "ESTIMATED",
+    "coordsStatus": "NEEDS_LOOKUP",
+    "personalRating": null,
+    "vending": null,
+    "address": "6303 NW Marine Drive",
+    "nearbyFood": []
+  },
+  {
+    "id": "kenny-lounge",
+    "name": "Douglas Kenny Building - Study Area",
+    "building": "Douglas Kenny",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "LOW",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": false,
+    "crowdingTimestamp": null,
+    "latitude": null,
+    "longitude": null,
+    "noiseLevel": "MODERATE",
+    "buildingCode": "KENN",
+    "category": "ACADEMIC_LOUNGE",
+    "accessPolicy": "UBC_COMMUNITY",
+    "audience": [
+      "ARTS"
+    ],
+    "features": [],
+    "description": "Psychology and Arts classroom building.",
+    "confidence": "ESTIMATED",
+    "coordsStatus": "NEEDS_LOOKUP",
+    "personalRating": null,
+    "vending": null,
+    "address": "2136 West Mall",
+    "nearbyFood": []
+  },
+  {
+    "id": "mcdonald-lounge",
+    "name": "J.B. MacDonald Building - Study Area",
+    "building": "J.B. MacDonald",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "LOW",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": false,
+    "crowdingTimestamp": null,
+    "latitude": null,
+    "longitude": null,
+    "noiseLevel": "QUIET",
+    "buildingCode": "MCDN",
+    "category": "ACADEMIC_LOUNGE",
+    "accessPolicy": "UBC_COMMUNITY",
+    "audience": [
+      "MEDICINE"
+    ],
+    "features": [],
+    "description": "Health-sciences building with a quiet feel.",
+    "confidence": "ESTIMATED",
+    "coordsStatus": "NEEDS_LOOKUP",
+    "personalRating": null,
+    "vending": null,
+    "address": "2199 West Mall",
+    "nearbyFood": []
+  },
+  {
+    "id": "dempster-lounge",
+    "name": "Hugh Dempster Pavilion - Study Area",
+    "building": "Hugh Dempster Pavilion",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "MODERATE",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": false,
+    "crowdingTimestamp": null,
+    "latitude": null,
+    "longitude": null,
+    "noiseLevel": "MODERATE",
+    "buildingCode": "DMP",
+    "category": "ACADEMIC_LOUNGE",
+    "accessPolicy": "UBC_COMMUNITY",
+    "audience": [
+      "SCIENCE",
+      "COMPUTER_SCIENCE"
+    ],
+    "features": [
+      "WHITEBOARDS_LIKELY"
+    ],
+    "description": "Teaching building with hallway seating.",
+    "confidence": "ESTIMATED",
+    "coordsStatus": "NEEDS_LOOKUP",
+    "personalRating": null,
+    "vending": null,
+    "address": "6245 Agronomy Road",
+    "nearbyFood": []
+  },
+  {
+    "id": "klinck-lounge",
+    "name": "Leonard S. Klinck (CSCI) - Study Area",
+    "building": "Leonard S. Klinck",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "LOW",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": false,
+    "crowdingTimestamp": null,
+    "latitude": null,
+    "longitude": null,
+    "noiseLevel": "MODERATE",
+    "buildingCode": "LSK",
+    "category": "ACADEMIC_LOUNGE",
+    "accessPolicy": "UBC_COMMUNITY",
+    "audience": [],
+    "features": [],
+    "description": "General classroom building.",
+    "confidence": "ESTIMATED",
+    "coordsStatus": "NEEDS_LOOKUP",
+    "personalRating": null,
+    "vending": null,
+    "address": "6356 Agricultural Road",
+    "nearbyFood": []
+  },
+  {
+    "id": "orchard-commons-lounge",
+    "name": "Orchard Commons - Study Lounges",
+    "building": "Orchard Commons",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "MODERATE",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": null,
+    "longitude": null,
+    "noiseLevel": "MODERATE",
+    "buildingCode": "ORCH",
+    "category": "ACADEMIC_LOUNGE",
+    "accessPolicy": "UBC_COMMUNITY",
+    "audience": [
+      "FIRST_YEAR"
+    ],
+    "features": [
+      "CAFE_ON_SITE"
+    ],
+    "description": "Home of Vantage College. Includes study space and a cafe.",
+    "confidence": "ESTIMATED",
+    "coordsStatus": "NEEDS_LOOKUP",
+    "personalRating": null,
+    "vending": null,
+    "address": "6363 Agronomy Road",
+    "nearbyFood": [
+      {
+        "id": "hero-coffee",
+        "name": "Hero Coffee + Market",
+        "walkMinutes": 1
+      }
+    ]
+  },
+  {
+    "id": "ponderosa-commons-lounge",
+    "name": "Ponderosa Commons - Study Lounges",
+    "building": "Ponderosa Commons North",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "MODERATE",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": null,
+    "longitude": null,
+    "noiseLevel": "MODERATE",
+    "buildingCode": "PCN",
+    "category": "ACADEMIC_LOUNGE",
+    "accessPolicy": "UBC_COMMUNITY",
+    "audience": [],
+    "features": [],
+    "description": "Central-campus building with study and dining space.",
+    "confidence": "ESTIMATED",
+    "coordsStatus": "NEEDS_LOOKUP",
+    "personalRating": null,
+    "vending": null,
+    "address": "6445 University Boulevard",
+    "nearbyFood": []
+  },
+  {
+    "id": "cirs-atrium",
+    "name": "CIRS - Atrium",
+    "building": "Centre for Interactive Research on Sustainability",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "LOW",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": null,
+    "longitude": null,
+    "noiseLevel": "QUIET",
+    "buildingCode": "CIRS",
+    "category": "ACADEMIC_LOUNGE",
+    "accessPolicy": "OPEN",
+    "audience": [],
+    "features": [
+      "NATURAL_LIGHT",
+      "ATRIUM"
+    ],
+    "description": "Bright public atrium in a sustainability building.",
+    "confidence": "ESTIMATED",
+    "coordsStatus": "NEEDS_LOOKUP",
+    "personalRating": null,
+    "vending": null,
+    "address": "2260 West Mall",
+    "nearbyFood": []
+  },
+  {
+    "id": "music-building-lounge",
+    "name": "Music Building - Study Area",
+    "building": "Music",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "LOW",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": false,
+    "crowdingTimestamp": null,
+    "latitude": null,
+    "longitude": null,
+    "noiseLevel": "LIVELY",
+    "buildingCode": "MUSC",
+    "category": "ACADEMIC_LOUNGE",
+    "accessPolicy": "UBC_COMMUNITY",
+    "audience": [
+      "ARTS"
+    ],
+    "features": [
+      "PRACTICE_NOISE"
+    ],
+    "description": "Expect music practice noise nearby.",
+    "confidence": "ESTIMATED",
+    "coordsStatus": "NEEDS_LOOKUP",
+    "personalRating": null,
+    "vending": null,
+    "address": "6361 Memorial Road",
+    "nearbyFood": []
+  },
+  {
+    "id": "edc-informal",
+    "name": "EDC - Informal Learning Spaces",
+    "building": "Wayne and William White Engineering Design Centre",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "HIGH",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "SUNDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "18:00"
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": 49.2617,
+    "longitude": -123.2492,
+    "noiseLevel": "MODERATE",
+    "buildingCode": "EDC",
+    "category": "ENGINEERING_SPACE",
+    "accessPolicy": "UBC_COMMUNITY",
+    "audience": [
+      "ENGINEERING"
+    ],
+    "features": [
+      "GROUP_STUDY_TABLES",
+      "ENGINEERING_STUDENTS_SPACE"
+    ],
+    "description": "Three-storey engineering student centre with over 140 seats. Published hours are not 24/7.",
+    "confidence": "SOURCED",
+    "coordsStatus": "APPROX",
+    "personalRating": null,
+    "vending": null,
+    "address": "2345 East Mall",
+    "nearbyFood": []
+  },
+  {
+    "id": "ceme-atrium",
+    "name": "CEME - Atrium & Study Areas",
+    "building": "Civil and Mechanical Engineering",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "MODERATE",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": 49.2627,
+    "longitude": -123.2484,
+    "noiseLevel": "MODERATE",
+    "buildingCode": "CEME",
+    "category": "ENGINEERING_SPACE",
+    "accessPolicy": "UBC_COMMUNITY",
+    "audience": [
+      "ENGINEERING"
+    ],
+    "features": [
+      "NATURAL_LIGHT"
+    ],
+    "description": "Civil and Mechanical Engineering building.",
+    "confidence": "ESTIMATED",
+    "coordsStatus": "APPROX",
+    "personalRating": null,
+    "vending": null,
+    "address": "6250 Applied Science Lane",
+    "nearbyFood": [
+      {
+        "id": "cafe-ami",
+        "name": "Cafe Ami (Brain Health)",
+        "walkMinutes": 4
+      }
+    ]
+  },
+  {
+    "id": "esc-student-centre",
+    "name": "Engineering Student Centre (ESC)",
+    "building": "Engineering Student Centre",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "HIGH",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "SUNDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "18:00"
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": 49.2621,
+    "longitude": -123.2486,
+    "noiseLevel": "LIVELY",
+    "buildingCode": "ESC",
+    "category": "ENGINEERING_SPACE",
+    "accessPolicy": "UBC_COMMUNITY",
+    "audience": [
+      "ENGINEERING"
+    ],
+    "features": [
+      "ENGINEERING_STUDENTS_SPACE",
+      "SOCIAL_HUB"
+    ],
+    "description": "Engineering Undergraduate Society hub. Social and often busy.",
+    "confidence": "ESTIMATED",
+    "coordsStatus": "APPROX",
+    "personalRating": null,
+    "vending": null,
+    "address": "2335 Engineering Road",
+    "nearbyFood": []
+  },
+  {
+    "id": "chbe-lounge",
+    "name": "CHBE Building - Study Areas",
+    "building": "Chemical and Biological Engineering Building",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "LOW",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": null,
+    "longitude": null,
+    "noiseLevel": "MODERATE",
+    "buildingCode": "CHBE",
+    "category": "ENGINEERING_SPACE",
+    "accessPolicy": "UBC_COMMUNITY",
+    "audience": [
+      "ENGINEERING"
+    ],
+    "features": [
+      "NATURAL_LIGHT"
+    ],
+    "description": "Chemical and Biological Engineering building.",
+    "confidence": "ESTIMATED",
+    "coordsStatus": "NEEDS_LOOKUP",
+    "personalRating": null,
+    "vending": null,
+    "address": "2360 East Mall",
+    "nearbyFood": []
+  },
+  {
+    "id": "frank-forward-lounge",
+    "name": "Frank Forward Building - Study Area",
+    "building": "Frank Forward",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "LOW",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": false,
+    "crowdingTimestamp": null,
+    "latitude": null,
+    "longitude": null,
+    "noiseLevel": "QUIET",
+    "buildingCode": "FORW",
+    "category": "ENGINEERING_SPACE",
+    "accessPolicy": "UBC_COMMUNITY",
+    "audience": [
+      "ENGINEERING"
+    ],
+    "features": [],
+    "description": "Smaller engineering building. Usually calm.",
+    "confidence": "ESTIMATED",
+    "coordsStatus": "NEEDS_LOOKUP",
+    "personalRating": null,
+    "vending": null,
+    "address": "6350 Stores Road",
+    "nearbyFood": []
+  },
+  {
+    "id": "brimacombe-lounge",
+    "name": "Brimacombe Building - Study Area",
+    "building": "The Brimacombe Building",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "LOW",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "20:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": false,
+    "crowdingTimestamp": null,
+    "latitude": 49.2613,
+    "longitude": -123.249,
+    "noiseLevel": "MODERATE",
+    "buildingCode": "BRIM",
+    "category": "ENGINEERING_SPACE",
+    "accessPolicy": "UBC_COMMUNITY",
+    "audience": [
+      "ENGINEERING"
+    ],
+    "features": [],
+    "description": "Engineering research and teaching building.",
+    "confidence": "ESTIMATED",
+    "coordsStatus": "APPROX",
+    "personalRating": null,
+    "vending": null,
+    "address": "2355 East Mall",
+    "nearbyFood": []
+  },
+  {
+    "id": "vanier-commonsblock",
+    "name": "Place Vanier - Commonsblock Study Spaces",
+    "building": "Place Vanier",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "LOW",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "SUNDAY": {
+        "closed": false,
+        "opens": "00:00",
+        "closes": "23:59"
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": null,
+    "longitude": null,
+    "noiseLevel": "QUIET",
+    "buildingCode": "VANIER",
+    "category": "RESIDENCE",
+    "accessPolicy": "RESIDENTS_ONLY",
+    "audience": [
+      "RESIDENCE:Place Vanier"
+    ],
+    "features": [
+      "MEAL_PLAN_NEARBY"
+    ],
+    "description": "First-year residence. UBC describes lots of study spaces here.",
+    "confidence": "ESTIMATED",
+    "coordsStatus": "NEEDS_LOOKUP",
+    "personalRating": null,
+    "vending": null,
+    "residence": "Place Vanier",
+    "accessNote": "Residents only (room card). Open to UBC-wide students only if you are signed in by a resident.",
+    "nearbyFood": []
+  },
+  {
+    "id": "totem-commonsblock",
+    "name": "Totem Park - Commonsblock Study Spaces",
+    "building": "Totem Park",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "LOW",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "SUNDAY": {
+        "closed": false,
+        "opens": "00:00",
+        "closes": "23:59"
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": null,
+    "longitude": null,
+    "noiseLevel": "QUIET",
+    "buildingCode": "TOTEM",
+    "category": "RESIDENCE",
+    "accessPolicy": "RESIDENTS_ONLY",
+    "audience": [
+      "RESIDENCE:Totem Park"
+    ],
+    "features": [
+      "MEAL_PLAN_NEARBY"
+    ],
+    "description": "First-year residence commonsblock.",
+    "confidence": "ESTIMATED",
+    "coordsStatus": "NEEDS_LOOKUP",
+    "personalRating": null,
+    "vending": null,
+    "residence": "Totem Park",
+    "accessNote": "Residents only (room card). Open to UBC-wide students only if you are signed in by a resident.",
+    "nearbyFood": []
+  },
+  {
+    "id": "gage-commonsblock",
+    "name": "Walter Gage - Commonsblock Study Spaces",
+    "building": "Walter Gage",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "LOW",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "SUNDAY": {
+        "closed": false,
+        "opens": "00:00",
+        "closes": "23:59"
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": null,
+    "longitude": null,
+    "noiseLevel": "QUIET",
+    "buildingCode": "GAGE",
+    "category": "RESIDENCE",
+    "accessPolicy": "RESIDENTS_ONLY",
+    "audience": [
+      "RESIDENCE:Walter Gage"
+    ],
+    "features": [
+      "NEAR_BUS_EXCHANGE"
+    ],
+    "description": "Residence near the bus exchange and recreation facilities.",
+    "confidence": "ESTIMATED",
+    "coordsStatus": "NEEDS_LOOKUP",
+    "personalRating": null,
+    "vending": null,
+    "residence": "Walter Gage",
+    "accessNote": "Residents only (room card). Open to UBC-wide students only if you are signed in by a resident.",
+    "nearbyFood": []
+  },
+  {
+    "id": "marine-drive-commonsblock",
+    "name": "Marine Drive - Commonsblock Study Spaces",
+    "building": "Marine Drive",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "LOW",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "SUNDAY": {
+        "closed": false,
+        "opens": "00:00",
+        "closes": "23:59"
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": null,
+    "longitude": null,
+    "noiseLevel": "QUIET",
+    "buildingCode": "MARD",
+    "category": "RESIDENCE",
+    "accessPolicy": "RESIDENTS_ONLY",
+    "audience": [
+      "RESIDENCE:Marine Drive"
+    ],
+    "features": [
+      "QUIET_WEST_CAMPUS"
+    ],
+    "description": "Quiet west-campus residence. Reported 24/7 room-card access to commonsblock study spaces.",
+    "confidence": "ESTIMATED",
+    "coordsStatus": "NEEDS_LOOKUP",
+    "personalRating": null,
+    "vending": null,
+    "residence": "Marine Drive",
+    "accessNote": "Residents only (room card). Open to UBC-wide students only if you are signed in by a resident.",
+    "nearbyFood": []
+  },
+  {
+    "id": "orchard-residence-lounge",
+    "name": "Orchard Commons Residence - Study Lounges",
+    "building": "Orchard Commons Residence",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "LOW",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "SUNDAY": {
+        "closed": false,
+        "opens": "00:00",
+        "closes": "23:59"
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": null,
+    "longitude": null,
+    "noiseLevel": "QUIET",
+    "buildingCode": "ORCH-RES",
+    "category": "RESIDENCE",
+    "accessPolicy": "RESIDENTS_ONLY",
+    "audience": [
+      "RESIDENCE:Orchard Commons"
+    ],
+    "features": [
+      "MEAL_PLAN_NEARBY"
+    ],
+    "description": "First-year residence tower with study lounges.",
+    "confidence": "ESTIMATED",
+    "coordsStatus": "NEEDS_LOOKUP",
+    "personalRating": null,
+    "vending": null,
+    "residence": "Orchard Commons",
+    "accessNote": "Residents only (room card). Open to UBC-wide students only if you are signed in by a resident.",
+    "nearbyFood": []
+  },
+  {
+    "id": "ponderosa-residence-lounge",
+    "name": "Ponderosa Commons Residence - Study Lounges",
+    "building": "Ponderosa Commons Residence",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "LOW",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "SUNDAY": {
+        "closed": false,
+        "opens": "00:00",
+        "closes": "23:59"
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": null,
+    "longitude": null,
+    "noiseLevel": "QUIET",
+    "buildingCode": "PCN-RES",
+    "category": "RESIDENCE",
+    "accessPolicy": "RESIDENTS_ONLY",
+    "audience": [
+      "RESIDENCE:Ponderosa Commons"
+    ],
+    "features": [
+      "CENTRAL_CAMPUS"
+    ],
+    "description": "Upper-year residence in the heart of campus.",
+    "confidence": "ESTIMATED",
+    "coordsStatus": "NEEDS_LOOKUP",
+    "personalRating": null,
+    "vending": null,
+    "residence": "Ponderosa Commons",
+    "accessNote": "Residents only (room card). Open to UBC-wide students only if you are signed in by a resident.",
+    "nearbyFood": []
+  },
+  {
+    "id": "exchange-residence-lounge",
+    "name": "Exchange Residence - Study Lounges",
+    "building": "Exchange Residence",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "LOW",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "SUNDAY": {
+        "closed": false,
+        "opens": "00:00",
+        "closes": "23:59"
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": null,
+    "longitude": null,
+    "noiseLevel": "QUIET",
+    "buildingCode": "EXCH",
+    "category": "RESIDENCE",
+    "accessPolicy": "RESIDENTS_ONLY",
+    "audience": [
+      "RESIDENCE:Exchange"
+    ],
+    "features": [
+      "NEAR_BUS_EXCHANGE"
+    ],
+    "description": "Upper-year residence beside the bus exchange.",
+    "confidence": "ESTIMATED",
+    "coordsStatus": "NEEDS_LOOKUP",
+    "personalRating": null,
+    "vending": null,
+    "residence": "Exchange",
+    "accessNote": "Residents only (room card). Open to UBC-wide students only if you are signed in by a resident.",
+    "nearbyFood": []
+  },
+  {
+    "id": "brock-commons-lounge",
+    "name": "Brock Commons - Study Lounges",
+    "building": "Brock Commons",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "LOW",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "SUNDAY": {
+        "closed": false,
+        "opens": "00:00",
+        "closes": "23:59"
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": null,
+    "longitude": null,
+    "noiseLevel": "QUIET",
+    "buildingCode": "BRCS",
+    "category": "RESIDENCE",
+    "accessPolicy": "RESIDENTS_ONLY",
+    "audience": [
+      "RESIDENCE:Brock Commons"
+    ],
+    "features": [
+      "CENTRAL_CAMPUS"
+    ],
+    "description": "Upper-year tall-wood residence near the Nest.",
+    "confidence": "ESTIMATED",
+    "coordsStatus": "NEEDS_LOOKUP",
+    "personalRating": null,
+    "vending": null,
+    "residence": "Brock Commons",
+    "accessNote": "Residents only (room card). Open to UBC-wide students only if you are signed in by a resident.",
+    "nearbyFood": []
+  },
+  {
+    "id": "bean-around-the-world",
+    "name": "Bean Around The World Coffee House & Bistro",
+    "building": "Bean Around The World Coffee House & Bistro",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": false,
+    "crowding": "MODERATE",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "17:00"
+      },
+      "SUNDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "17:00"
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": null,
+    "longitude": null,
+    "noiseLevel": "QUIET",
+    "buildingCode": "BEAN",
+    "category": "CAFE",
+    "accessPolicy": "OPEN",
+    "audience": [],
+    "features": [
+      "NATURAL_LIGHT",
+      "LAPTOP_FRIENDLY"
+    ],
+    "description": "Rustic, peaceful and bright. Seating can fill up when people spread out.",
+    "confidence": "SOURCED",
+    "coordsStatus": "NEEDS_LOOKUP",
+    "personalRating": null,
+    "vending": null,
+    "address": "6308 Thunderbird Blvd",
+    "googleRating": 4.0,
+    "googleRatingCount": 514,
+    "ratingSource": "team PDF (Google snapshot)",
+    "nearbyFood": []
+  },
+  {
+    "id": "loafe-sauder",
+    "name": "Loafe Cafe - Sauder",
+    "building": "Loafe Cafe - Sauder",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "MODERATE",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "18:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "18:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "18:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "18:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "18:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "09:00",
+        "closes": "15:00"
+      },
+      "SUNDAY": {
+        "closed": false,
+        "opens": "09:00",
+        "closes": "15:00"
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": 49.265,
+    "longitude": -123.2533,
+    "noiseLevel": "MODERATE",
+    "buildingCode": "ANGU",
+    "category": "CAFE",
+    "accessPolicy": "OPEN",
+    "audience": [],
+    "features": [
+      "LAPTOP_FRIENDLY",
+      "PATIO",
+      "SEATS_106"
+    ],
+    "description": "Study tables, Wi-Fi and a calmer vibe than the big campus hubs.",
+    "confidence": "SOURCED",
+    "coordsStatus": "APPROX",
+    "personalRating": null,
+    "vending": null,
+    "address": "2053 Main Mall (Henry Angus)",
+    "googleRating": 3.8,
+    "googleRatingCount": 65,
+    "ratingSource": "team PDF (Google snapshot)",
+    "nearbyFood": []
+  },
+  {
+    "id": "loafe-alumni",
+    "name": "Loafe Cafe - Alumni Centre",
+    "building": "Loafe Cafe - Alumni Centre",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "MODERATE",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "18:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "18:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "18:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "18:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "19:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "09:00",
+        "closes": "17:00"
+      },
+      "SUNDAY": {
+        "closed": false,
+        "opens": "09:00",
+        "closes": "17:00"
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": null,
+    "longitude": null,
+    "noiseLevel": "MODERATE",
+    "buildingCode": "ALUM",
+    "category": "CAFE",
+    "accessPolicy": "OPEN",
+    "audience": [],
+    "features": [
+      "OUTLETS",
+      "PATIO",
+      "LAPTOP_FRIENDLY"
+    ],
+    "description": "Bright and airy with outlets and Wi-Fi. Gets packed at peak study hours.",
+    "confidence": "SOURCED",
+    "coordsStatus": "NEEDS_LOOKUP",
+    "personalRating": null,
+    "vending": null,
+    "address": "6163 University Blvd",
+    "googleRating": 4.1,
+    "googleRatingCount": 460,
+    "ratingSource": "team PDF (Google snapshot)",
+    "nearbyFood": []
+  },
+  {
+    "id": "stir-it-up",
+    "name": "Stir It Up Cafe",
+    "building": "Stir It Up Cafe",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": false,
+    "crowding": "MODERATE",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "18:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "18:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "18:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "16:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "16:00"
+      },
+      "SATURDAY": {
+        "closed": true
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": 49.2698,
+    "longitude": -123.2546,
+    "noiseLevel": "MODERATE",
+    "buildingCode": "BUCH",
+    "category": "CAFE",
+    "accessPolicy": "OPEN",
+    "audience": [],
+    "features": [
+      "LAPTOP_FRIENDLY"
+    ],
+    "description": "Cafe-style seating for solo or group work. Weekend hours not listed (assumed closed).",
+    "confidence": "SOURCED",
+    "coordsStatus": "APPROX",
+    "personalRating": null,
+    "vending": null,
+    "address": "1866 Main Mall (Buchanan)",
+    "googleRating": 3.0,
+    "googleRatingCount": 42,
+    "ratingSource": "team PDF (Google snapshot)",
+    "nearbyFood": []
+  },
+  {
+    "id": "hero-coffee",
+    "name": "Hero Coffee + Market",
+    "building": "Hero Coffee + Market",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": false,
+    "crowding": "MODERATE",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "17:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "17:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "17:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "17:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "17:00"
+      },
+      "SATURDAY": {
+        "closed": true
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": null,
+    "longitude": null,
+    "noiseLevel": "MODERATE",
+    "buildingCode": "ORCH",
+    "category": "CAFE",
+    "accessPolicy": "OPEN",
+    "audience": [],
+    "features": [],
+    "description": "In Orchard Commons. Hours were not in the notes: verify.",
+    "confidence": "ESTIMATED",
+    "coordsStatus": "NEEDS_LOOKUP",
+    "personalRating": null,
+    "vending": null,
+    "address": "6363 Agronomy Rd",
+    "googleRating": 4.1,
+    "googleRatingCount": 55,
+    "ratingSource": "team PDF (Google snapshot)",
+    "nearbyFood": []
+  },
+  {
+    "id": "blue-chip-nest",
+    "name": "Blue Chip Cafe (AMS Nest)",
+    "building": "Blue Chip Cafe (AMS Nest)",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "MODERATE",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "19:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "19:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "19:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "19:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "19:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "09:00",
+        "closes": "17:00"
+      },
+      "SUNDAY": {
+        "closed": false,
+        "opens": "09:00",
+        "closes": "17:00"
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": 49.2669,
+    "longitude": -123.2492,
+    "noiseLevel": "LIVELY",
+    "buildingCode": "NEST",
+    "category": "CAFE",
+    "accessPolicy": "OPEN",
+    "audience": [],
+    "features": [
+      "COOKIES",
+      "BUSY_SOCIAL_HUB"
+    ],
+    "description": "Student staple. Lines and Nest seating get busy.",
+    "confidence": "SOURCED",
+    "coordsStatus": "APPROX",
+    "personalRating": null,
+    "vending": null,
+    "address": "6133 University Blvd #1302",
+    "googleRating": 4.1,
+    "googleRatingCount": 400,
+    "ratingSource": "team PDF (Google snapshot)",
+    "nearbyFood": []
+  },
+  {
+    "id": "jj-bean-univ-blvd",
+    "name": "JJ Bean Coffee Roasters",
+    "building": "JJ Bean Coffee Roasters",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": false,
+    "crowding": "MODERATE",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "19:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "19:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "19:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "19:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "19:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "17:00"
+      },
+      "SUNDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "17:00"
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": null,
+    "longitude": null,
+    "noiseLevel": "MODERATE",
+    "buildingCode": "JJB",
+    "category": "CAFE",
+    "accessPolicy": "OPEN",
+    "audience": [],
+    "features": [
+      "PATIO",
+      "TWO_STOREY",
+      "NEAR_TRANSIT"
+    ],
+    "description": "Near transit with two floors and a patio. Good for a short session.",
+    "confidence": "SOURCED",
+    "coordsStatus": "NEEDS_LOOKUP",
+    "personalRating": null,
+    "vending": null,
+    "address": "6005 University Blvd",
+    "googleRating": 4.3,
+    "googleRatingCount": 411,
+    "ratingSource": "team PDF (Google snapshot)",
+    "nearbyFood": []
+  },
+  {
+    "id": "great-dane-coffee",
+    "name": "Great Dane Coffee",
+    "building": "Great Dane Coffee",
+    "individualStudy": true,
+    "groupStudy": false,
+    "chargingOutlets": false,
+    "crowding": "MODERATE",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "18:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "18:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "18:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "18:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "18:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "09:00",
+        "closes": "17:00"
+      },
+      "SUNDAY": {
+        "closed": false,
+        "opens": "09:00",
+        "closes": "17:00"
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": null,
+    "longitude": null,
+    "noiseLevel": "LIVELY",
+    "buildingCode": "GDC",
+    "category": "CAFE",
+    "accessPolicy": "OPEN",
+    "audience": [],
+    "features": [
+      "PATIO"
+    ],
+    "description": "Specialty coffee. Compact indoors, better for quick stops and patio hangs.",
+    "confidence": "SOURCED",
+    "coordsStatus": "NEEDS_LOOKUP",
+    "personalRating": null,
+    "vending": null,
+    "address": "6011 Walter Gage Rd",
+    "googleRating": 4.3,
+    "googleRatingCount": 625,
+    "ratingSource": "team PDF (Google snapshot)",
+    "nearbyFood": []
+  },
+  {
+    "id": "mighty-oak-well",
+    "name": "The Mighty Oak @ the Well Cafe",
+    "building": "The Mighty Oak @ the Well Cafe",
+    "individualStudy": true,
+    "groupStudy": false,
+    "chargingOutlets": false,
+    "crowding": "MODERATE",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "15:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "15:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "15:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "15:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "15:00"
+      },
+      "SATURDAY": {
+        "closed": true
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": null,
+    "longitude": null,
+    "noiseLevel": "QUIET",
+    "buildingCode": "OAK",
+    "category": "CAFE",
+    "accessPolicy": "OPEN",
+    "audience": [],
+    "features": [],
+    "description": "Highly rated daytime spot.",
+    "confidence": "SOURCED",
+    "coordsStatus": "NEEDS_LOOKUP",
+    "personalRating": null,
+    "vending": null,
+    "address": "5800 University Blvd (Regent College)",
+    "googleRating": 4.7,
+    "googleRatingCount": 33,
+    "ratingSource": "team PDF (Google snapshot)",
+    "nearbyFood": []
+  },
+  {
+    "id": "cafe-ami",
+    "name": "Cafe Ami (Brain Health)",
+    "building": "Cafe Ami (Brain Health)",
+    "individualStudy": true,
+    "groupStudy": false,
+    "chargingOutlets": false,
+    "crowding": "MODERATE",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "16:30"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "16:30"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "16:30"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "16:30"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "16:30"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "16:30"
+      },
+      "SUNDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "16:30"
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": 49.265,
+    "longitude": -123.2466,
+    "noiseLevel": "MODERATE",
+    "buildingCode": "DMCBH",
+    "category": "CAFE",
+    "accessPolicy": "OPEN",
+    "audience": [],
+    "features": [],
+    "description": "Good for a daytime break. In the Djavad Mowafaghian Centre for Brain Health.",
+    "confidence": "SOURCED",
+    "coordsStatus": "APPROX",
+    "personalRating": null,
+    "vending": null,
+    "address": "2215 Wesbrook Mall",
+    "googleRating": 3.8,
+    "googleRatingCount": 62,
+    "ratingSource": "team PDF (Google snapshot)",
+    "nearbyFood": []
+  },
+  {
+    "id": "agora-eats",
+    "name": "Agora Eats Cafe",
+    "building": "Agora Eats Cafe",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": false,
+    "crowding": "MODERATE",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "10:00",
+        "closes": "14:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "10:00",
+        "closes": "14:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "10:00",
+        "closes": "14:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "10:00",
+        "closes": "14:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "10:00",
+        "closes": "14:00"
+      },
+      "SATURDAY": {
+        "closed": true
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": null,
+    "longitude": null,
+    "noiseLevel": "MODERATE",
+    "buildingCode": "MCML",
+    "category": "CAFE",
+    "accessPolicy": "OPEN",
+    "audience": [],
+    "features": [
+      "STUDENT_RUN",
+      "NON_PROFIT"
+    ],
+    "description": "Student- and volunteer-run cafe with short weekday lunch hours.",
+    "confidence": "SOURCED",
+    "coordsStatus": "NEEDS_LOOKUP",
+    "personalRating": null,
+    "vending": null,
+    "address": "2357 Main Mall",
+    "googleRating": 4.7,
+    "googleRatingCount": 73,
+    "ratingSource": "team PDF (Google snapshot)",
+    "nearbyFood": []
+  },
+  {
+    "id": "perugia-caffe",
+    "name": "Perugia Italian Caffe",
+    "building": "Perugia Italian Caffe",
+    "individualStudy": true,
+    "groupStudy": false,
+    "chargingOutlets": false,
+    "crowding": "MODERATE",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "15:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "15:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "15:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "15:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "12:00"
+      },
+      "SATURDAY": {
+        "closed": true
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": null,
+    "longitude": null,
+    "noiseLevel": "MODERATE",
+    "buildingCode": "LSC",
+    "category": "CAFE",
+    "accessPolicy": "OPEN",
+    "audience": [],
+    "features": [],
+    "description": "Morning to early-afternoon spot by the LSC atrium.",
+    "confidence": "SOURCED",
+    "coordsStatus": "NEEDS_LOOKUP",
+    "personalRating": null,
+    "vending": null,
+    "address": "2350 Health Sciences Mall",
+    "googleRating": 3.2,
+    "googleRatingCount": 167,
+    "ratingSource": "team PDF (Google snapshot)",
+    "nearbyFood": []
+  },
+  {
+    "id": "cedar-cafe-moa",
+    "name": "Cedar Cafe at MOA",
+    "building": "Cedar Cafe at MOA",
+    "individualStudy": true,
+    "groupStudy": false,
+    "chargingOutlets": false,
+    "crowding": "MODERATE",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "10:00",
+        "closes": "17:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "10:00",
+        "closes": "17:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "10:00",
+        "closes": "17:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "10:00",
+        "closes": "17:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "10:00",
+        "closes": "17:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "10:00",
+        "closes": "17:00"
+      },
+      "SUNDAY": {
+        "closed": false,
+        "opens": "10:00",
+        "closes": "17:00"
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": 49.2695,
+    "longitude": -123.2599,
+    "noiseLevel": "QUIET",
+    "buildingCode": "MOA",
+    "category": "CAFE",
+    "accessPolicy": "OPEN",
+    "audience": [],
+    "features": [],
+    "description": "Museum cafe, best for a relaxed break.",
+    "confidence": "SOURCED",
+    "coordsStatus": "APPROX",
+    "personalRating": null,
+    "vending": null,
+    "address": "6393 NW Marine Dr",
+    "googleRating": 4.4,
+    "googleRatingCount": 18,
+    "ratingSource": "team PDF (Google snapshot)",
+    "nearbyFood": []
+  },
+  {
+    "id": "starbucks-univ-blvd",
+    "name": "Starbucks Coffee Company",
+    "building": "Starbucks Coffee Company",
+    "individualStudy": true,
+    "groupStudy": false,
+    "chargingOutlets": false,
+    "crowding": "MODERATE",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "18:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "18:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "18:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "18:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "18:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "10:00",
+        "closes": "17:00"
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": null,
+    "longitude": null,
+    "noiseLevel": "LIVELY",
+    "buildingCode": "SBX",
+    "category": "CAFE",
+    "accessPolicy": "OPEN",
+    "audience": [],
+    "features": [
+      "LIMITED_SEATING"
+    ],
+    "description": "Little or no indoor seating reported. Better for takeaway than studying.",
+    "confidence": "SOURCED",
+    "coordsStatus": "NEEDS_LOOKUP",
+    "personalRating": null,
+    "vending": null,
+    "address": "6200 University Blvd",
+    "googleRating": 2.6,
+    "googleRatingCount": 166,
+    "ratingSource": "team PDF (Google snapshot)",
+    "nearbyFood": []
+  }
+]

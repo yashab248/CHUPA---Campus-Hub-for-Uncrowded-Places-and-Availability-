@@ -1,0 +1,77 @@
+﻿spot_id,name,pdf_page,pdf_list_number,original_pdf_label,filename,dimensions,status,rights_note
+ikb-main-floor,Irving K. Barber Learning Centre - Main Floor,1,1,1. Irving K. Barber Learning Centre – Main Floor,ikb-main-floor__01.jpg,618x495,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+ikb-reading-room,Irving K. Barber Learning Centre - Reading Room,2,2,2. Irving K. Barber Learning Centre – Reading Room,ikb-reading-room__01.jpg,1440x960,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+koerner-quiet,Koerner Library - Quiet Floors,2,3,3. Koerner Library – Quiet Floors,koerner-quiet__01.jpg,1440x960,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+koerner-group,Koerner Library - Group Study Rooms,3,4,4. Koerner Library – Group Study Rooms,koerner-group__01.jpg,300x200,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+nest-study,The Nest - Study Lounge,3,5,5. The Nest – Study Lounge,nest-study__01.jpg,1440x1080,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+woodward-main,Woodward Library - Main Reading Area,4,7,7. Woodward Library – Main Reading Area,woodward-main__01.jpg,800x338,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+woodward-group,Woodward Library - Group Rooms,4,8,8. Woodward Library – Group Rooms,woodward-group__01.jpg,300x200,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+chapman-lc,Chapman Learning Commons,5,9,9. Chapman Learning Commons,chapman-lc__01.jpg,985x554,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+henry-angus-atrium,Henry Angus Atrium,5,10,10.Henry Angus Atrium,henry-angus-atrium__01.jpg,799x1200,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+life-building-lounge,Life Building Study Lounge,6,11,11.Life Building Study Lounge,life-building-lounge__01.jpg,640x479,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+macleod-lounge,MacLeod Building Lounge,7,12,12.MacLeod Building Lounge,macleod-lounge__01.jpg,515x388,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+icics-commons,CS Building Student Commons,8,13,13.CS Building Student Commons,icics-commons__01.jpg,335x597,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+sauder-commons,Sauder Learning Commons,9,14,14.Sauder Learning Commons,sauder-commons__01.jpg,1440x956,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+buchanan-lounge,Buchanan Lounge,10,15,15.Buchanan Lounge,buchanan-lounge__01.jpg,900x675,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+kaiser-lounge,Fred Kaiser Building Lounge,11,16,16.Fred Kaiser Building Lounge,kaiser-lounge__01.jpg,1440x1123,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+ikb-maa-library,"Music, Art & Architecture Library (IKB)",12,17,"17.Music, Art & Architecture Library (IKB)",ikb-maa-library__01.jpg,678x452,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+ikb-rare-books,Rare Books & Special Collections / University Archives,12,18,18.Rare Books & Special Collections / University Archives,ikb-rare-books__01.jpg,920x512,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+allard-law-library,Allard Law Library,13,19,19.Allard Law Library,allard-law-library__01.jpg,525x380,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+allard-hall-atrium,Allard Hall - Atrium & Student Commons,14,20,20.Allard Hall – Atrium & Student Commons,allard-hall-atrium__01.jpg,1440x959,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+david-lam-library,David Lam Management Research Library,14,21,21.David Lam Management Research Library,david-lam-library__01.jpg,900x250,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+asian-library,Asian Library,15,22,22.Asian Library,asian-library__01.jpg,300x169,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+xwi7xwa-library,X̱wi7x̱wa Library,15,23,23.X̱ wi7x̱ wa Library,xwi7xwa-library__01.jpg,768x576,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+education-library,Education Library,16,24,24.Education Library,education-library__01.jpg,1280x720,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+parc-library,Library PARC @ UBC,16,25,25.Library PARC @ UBC,parc-library__01.jpg,528x352,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+irc-lounge,P.A. Woodward Instructional Resources Centre (IRC),17,26,26.P.A. Woodward Instructional Resources Centre (IRC),irc-lounge__01.jpg,240x180,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+arts-student-centre,Arts Student Centre,17,27,27.Arts Student Centre,arts-student-centre__01.jpg,447x447,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+math-building-lounge,Mathematics Building - Study Area,18,28,28.Mathematics Building – Study Area,math-building-lounge__01.jpg,1440x521,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+math-annex-lounge,Mathematics Annex - Study Area,18,29,29.Mathematics Annex – Study Area,math-annex-lounge__01.jpg,1440x960,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+geography-lounge,Geography Building - Study Area,19,30,30.Geography Building – Study Area,geography-lounge__01.jpg,1024x356,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+hennings-lounge,Hennings Building - Study Area,19,31,31.Hennings Building – Study Area,hennings-lounge__01.jpg,1440x960,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+hebb-lounge,Hebb Building - Study Area,20,32,32.Hebb Building – Study Area,hebb-lounge__01.jpg,1280x757,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+forestry-sciences-lounge,Forest Sciences Centre - Atrium,21,33,33.Forest Sciences Centre – Atrium,forestry-sciences-lounge__01.jpg,452x678,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+chemistry-lounge,Chemistry Building - Study Area,21,34,34.Chemistry Building – Study Area,chemistry-lounge__01.jpg,330x247,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+biological-sciences-lounge,Biological Sciences - Study Area,22,35,35.Biological Sciences – Study Area,biological-sciences-lounge__01.jpg,600x758,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+esb-lounge,Earth Sciences Building - Study Area,23,36,36.Earth Sciences Building – Study Area,esb-lounge__01.jpg,1200x800,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+gateway-building,Gateway Building,24,38,38. Gateway Building,gateway-building__01.jpg,1080x1440,staged-for-gateway-entry,Supplied PDF; photo provenance/licence not independently confirmed.
+gateway-building,Gateway Building,25,38,38. Gateway Building,gateway-building__02.jpg,452x678,staged-for-gateway-entry,Supplied PDF; photo provenance/licence not independently confirmed.
+lsc-atrium,Life Sciences Centre - Atrium,26,39,39.Life Sciences Centre – Atrium,lsc-atrium__01.jpg,1024x640,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+macmillan-lounge,MacMillan Building - Study Area,27,40,40.MacMillan Building – Study Area,macmillan-lounge__01.jpg,1200x800,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+fnh-lounge,"Food, Nutrition and Health - Study Area",28,41,"41.Food, Nutrition and Health – Study Area",fnh-lounge__01.jpg,1080x711,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+anso-lounge,Anthropology & Sociology - Study Area,29,42,42.Anthropology & Sociology – Study Area,anso-lounge__01.jpg,1440x1440,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+kenny-lounge,Douglas Kenny Building - Study Area,30,43,43.Douglas Kenny Building – Study Area,kenny-lounge__01.jpg,1024x681,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+mcdonald-lounge,J.B. MacDonald Building - Study Area,30,44,44.J.B. MacDonald Building – Study Area,mcdonald-lounge__01.jpg,590x250,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+dempster-lounge,Hugh Dempster Pavilion - Study Area,31,45,45.Hugh Dempster Pavilion – Study Area,dempster-lounge__01.jpg,738x384,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+klinck-lounge,Leonard S. Klinck (CSCI) - Study Area,32,46,Leonard S. Klinck (CSCI) – Study Area,klinck-lounge__01.jpg,640x1137,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+orchard-commons-lounge,Orchard Commons - Study Lounges,33,47,47.Orchard Commons – Study Lounges,orchard-commons-lounge__01.jpg,580x374,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+ponderosa-commons-lounge,Ponderosa Commons - Study Lounges,34,48,48.Ponderosa Commons – Study Lounges,ponderosa-commons-lounge__01.jpg,800x907,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+cirs-atrium,CIRS - Atrium,35,49,49.CIRS – Atrium,cirs-atrium__01.jpg,1440x958,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+music-building-lounge,Music Building - Study Area,35,50,50.Music Building – Study Area,music-building-lounge__01.jpg,750x400,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+edc-informal,EDC - Informal Learning Spaces,36,51,51.EDC – Informal Learning Spaces,edc-informal__01.jpg,380x254,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+ceme-atrium,CEME - Atrium & Study Areas,36,51,51.CEME – Atrium & Study Areas,ceme-atrium__01.jpg,1280x720,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+esc-student-centre,Engineering Student Centre (ESC),37,52,52.Engineering Student Centre (ESC),esc-student-centre__01.jpg,580x436,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+chbe-lounge,CHBE Building - Study Areas,38,53,53.CHBE Building – Study Areas,chbe-lounge__01.jpg,818x1024,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+frank-forward-lounge,Frank Forward Building - Study Area,39,54,54.Frank Forward Building – Study Area,frank-forward-lounge__01.jpg,940x627,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+brimacombe-lounge,Brimacombe Building - Study Area,40,55,55.Brimacombe Building – Study Area,brimacombe-lounge__01.jpg,1400x1000,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+vanier-commonsblock,Place Vanier - Commonsblock Study Spaces,41,56,56.Place Vanier – Commonsblock Study Spaces,vanier-commonsblock__01.jpg,678x452,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+totem-commonsblock,Totem Park - Commonsblock Study Spaces,42,57,57.Totem Park – Commonsblock Study Spaces,totem-commonsblock__01.jpg,720x480,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+gage-commonsblock,Walter Gage - Commonsblock Study Spaces,43,58,58.Walter Gage – Commonsblock Study Spaces,gage-commonsblock__01.jpg,720x480,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+marine-drive-commonsblock,Marine Drive - Commonsblock Study Spaces,44,59,59.Marine Drive – Commonsblock Study Spaces,marine-drive-commonsblock__01.jpg,678x452,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+orchard-residence-lounge,Orchard Commons Residence - Study Lounges,44,60,60.Orchard Commons Residence – Study Lounges,orchard-residence-lounge__01.jpg,1440x823,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+ponderosa-residence-lounge,Ponderosa Commons Residence - Study Lounges,46,61,61.Ponderosa Commons Residence – Study Lounges,ponderosa-residence-lounge__01.jpg,1080x1440,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+exchange-residence-lounge,Exchange Residence - Study Lounges,47,62,62.Exchange Residence – Study Lounges,exchange-residence-lounge__01.jpg,1440x960,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+brock-commons-lounge,Brock Commons - Study Lounges,48,63,63.Brock Commons – Study Lounges,brock-commons-lounge__01.jpg,723x423,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+bean-around-the-world,Bean Around The World Coffee House & Bistro,48,64,64.Bean Around The World Coffee House & Bistro,bean-around-the-world__01.jpg,1000x511,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+loafe-sauder,Loafe Cafe - Sauder,49,65,65.Loafe Cafe – Sauder,loafe-sauder__01.jpg,515x388,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+loafe-alumni,Loafe Cafe - Alumni Centre,50,66,66.Loafe Cafe – Alumni Centre,loafe-alumni__01.jpg,638x480,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+stir-it-up,Stir It Up Cafe,50,67,67.Stir It Up Cafe,stir-it-up__01.jpg,225x225,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+hero-coffee,Hero Coffee + Market,51,68,68.Hero Coffee + Market,hero-coffee__01.jpg,300x200,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+blue-chip-nest,Blue Chip Cafe (AMS Nest),51,69,69.Blue Chip Cafe (AMS Nest),blue-chip-nest__01.jpg,800x600,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+jj-bean-univ-blvd,JJ Bean Coffee Roasters,52,70,70.JJ Bean Coffee Roasters,jj-bean-univ-blvd__01.jpg,225x225,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+great-dane-coffee,Great Dane Coffee,53,71,71.Great Dane Coffee,great-dane-coffee__01.jpg,1080x1440,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+mighty-oak-well,The Mighty Oak @ the Well Cafe,54,72,72.The Mighty Oak @ the Well Cafe,mighty-oak-well__01.jpg,1024x576,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+cafe-ami,Cafe Ami (Brain Health),54,73,73.Cafe Ami (Brain Health),cafe-ami__01.jpg,547x365,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+agora-eats,Agora Eats Cafe,55,74,74.Agora Eats Cafe,agora-eats__01.jpg,640x480,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+perugia-caffe,Perugia Italian Caffe,56,75,75.Perugia Italian Caffe,perugia-caffe__01.jpg,1024x683,installed,Supplied PDF; photo provenance/licence not independently confirmed.
+starbucks-univ-blvd,Starbucks Coffee Company,57,77,77.Starbucks Coffee Company,starbucks-univ-blvd__01.jpg,348x348,installed,Supplied PDF; photo provenance/licence not independently confirmed.

@@ -1,0 +1,788 @@
+[
+  {
+    "id": "ikb-main-floor",
+    "name": "Irving K. Barber Learning Centre - Main Floor",
+    "building": "Irving K. Barber Learning Centre",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "HIGH",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "23:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "23:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "23:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "23:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "07:30",
+        "closes": "23:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "09:00",
+        "closes": "21:00"
+      },
+      "SUNDAY": {
+        "closed": false,
+        "opens": "09:00",
+        "closes": "21:00"
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": 49.2677,
+    "longitude": -123.2527,
+    "noiseLevel": "MODERATE"
+  },
+  {
+    "id": "ikb-reading-room",
+    "name": "Irving K. Barber Learning Centre - Reading Room",
+    "building": "Irving K. Barber Learning Centre",
+    "individualStudy": true,
+    "groupStudy": false,
+    "chargingOutlets": true,
+    "crowding": "MODERATE",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "10:00",
+        "closes": "18:00"
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": 49.2677,
+    "longitude": -123.2527,
+    "noiseLevel": "QUIET"
+  },
+  {
+    "id": "koerner-quiet",
+    "name": "Koerner Library - Quiet Floors",
+    "building": "Koerner Library",
+    "individualStudy": true,
+    "groupStudy": false,
+    "chargingOutlets": true,
+    "crowding": "MODERATE",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "10:00",
+        "closes": "18:00"
+      },
+      "SUNDAY": {
+        "closed": false,
+        "opens": "10:00",
+        "closes": "18:00"
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": 49.2666,
+    "longitude": -123.2552,
+    "noiseLevel": "QUIET"
+  },
+  {
+    "id": "koerner-group",
+    "name": "Koerner Library - Group Study Rooms",
+    "building": "Koerner Library",
+    "individualStudy": false,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "HIGH",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "10:00",
+        "closes": "18:00"
+      },
+      "SUNDAY": {
+        "closed": false,
+        "opens": "10:00",
+        "closes": "18:00"
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": 49.2666,
+    "longitude": -123.2552,
+    "noiseLevel": "MODERATE"
+  },
+  {
+    "id": "nest-study",
+    "name": "The Nest - Study Lounge",
+    "building": "AMS Student Nest",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "HIGH",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "09:00",
+        "closes": "20:00"
+      },
+      "SUNDAY": {
+        "closed": false,
+        "opens": "09:00",
+        "closes": "20:00"
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": 49.2669,
+    "longitude": -123.2493,
+    "noiseLevel": "LIVELY"
+  },
+  {
+    "id": "nest-pit",
+    "name": "The Nest - The Pit",
+    "building": "AMS Student Nest",
+    "individualStudy": false,
+    "groupStudy": true,
+    "chargingOutlets": false,
+    "crowding": "UNKNOWN",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "09:00",
+        "closes": "21:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "09:00",
+        "closes": "21:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "09:00",
+        "closes": "21:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "09:00",
+        "closes": "21:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "09:00",
+        "closes": "21:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "10:00",
+        "closes": "18:00"
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": 49.2669,
+    "longitude": -123.2493,
+    "noiseLevel": "LIVELY"
+  },
+  {
+    "id": "woodward-main",
+    "name": "Woodward Library - Main Reading Area",
+    "building": "Woodward Library",
+    "individualStudy": true,
+    "groupStudy": false,
+    "chargingOutlets": true,
+    "crowding": "LOW",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "10:00",
+        "closes": "18:00"
+      },
+      "SUNDAY": {
+        "closed": false,
+        "opens": "10:00",
+        "closes": "18:00"
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": 49.2646,
+    "longitude": -123.2459,
+    "noiseLevel": "QUIET"
+  },
+  {
+    "id": "woodward-group",
+    "name": "Woodward Library - Group Rooms",
+    "building": "Woodward Library",
+    "individualStudy": false,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "MODERATE",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "10:00",
+        "closes": "18:00"
+      },
+      "SUNDAY": {
+        "closed": false,
+        "opens": "10:00",
+        "closes": "18:00"
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": 49.2646,
+    "longitude": -123.2459,
+    "noiseLevel": "MODERATE"
+  },
+  {
+    "id": "chapman-lc",
+    "name": "Chapman Learning Commons",
+    "building": "Irving K. Barber Learning Centre",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "MODERATE",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "22:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "10:00",
+        "closes": "18:00"
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": 49.2677,
+    "longitude": -123.2527,
+    "noiseLevel": "MODERATE"
+  },
+  {
+    "id": "henry-angus-atrium",
+    "name": "Henry Angus Atrium",
+    "building": "Henry Angus Building",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "MODERATE",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "21:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "21:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "21:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "21:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "21:00"
+      },
+      "SATURDAY": {
+        "closed": true
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": 49.2649,
+    "longitude": -123.2534,
+    "noiseLevel": "MODERATE"
+  },
+  {
+    "id": "life-building-lounge",
+    "name": "Life Building Study Lounge",
+    "building": "Life Building",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "LOW",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "20:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "20:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "20:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "20:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "20:00"
+      },
+      "SATURDAY": {
+        "closed": true
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": 49.2625,
+    "longitude": -123.25,
+    "noiseLevel": "MODERATE"
+  },
+  {
+    "id": "macleod-lounge",
+    "name": "MacLeod Building Lounge",
+    "building": "MacLeod Building",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "LOW",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "22:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "22:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "22:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "22:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "22:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "09:00",
+        "closes": "17:00"
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": 49.2623,
+    "longitude": -123.25,
+    "noiseLevel": "MODERATE"
+  },
+  {
+    "id": "icics-commons",
+    "name": "CS Building Student Commons",
+    "building": "ICICS/CS Building",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "MODERATE",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "22:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "22:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "22:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "22:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "22:00"
+      },
+      "SATURDAY": {
+        "closed": false,
+        "opens": "09:00",
+        "closes": "18:00"
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": 49.2611,
+    "longitude": -123.2488,
+    "noiseLevel": "MODERATE"
+  },
+  {
+    "id": "sauder-commons",
+    "name": "Sauder Learning Commons",
+    "building": "Henry Angus Building",
+    "individualStudy": false,
+    "groupStudy": true,
+    "chargingOutlets": true,
+    "crowding": "UNKNOWN",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "21:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "21:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "21:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "21:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "21:00"
+      },
+      "SATURDAY": {
+        "closed": true
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": true,
+    "crowdingTimestamp": null,
+    "latitude": 49.2649,
+    "longitude": -123.2534,
+    "noiseLevel": "MODERATE"
+  },
+  {
+    "id": "buchanan-lounge",
+    "name": "Buchanan Lounge",
+    "building": "Buchanan Building",
+    "individualStudy": true,
+    "groupStudy": false,
+    "chargingOutlets": false,
+    "crowding": "LOW",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "20:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "20:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "20:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "20:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "08:00",
+        "closes": "20:00"
+      },
+      "SATURDAY": {
+        "closed": true
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": false,
+    "crowdingTimestamp": null,
+    "latitude": 49.2697,
+    "longitude": -123.2546,
+    "noiseLevel": "QUIET"
+  },
+  {
+    "id": "kaiser-lounge",
+    "name": "Fred Kaiser Building Lounge",
+    "building": "Fred Kaiser Building",
+    "individualStudy": true,
+    "groupStudy": true,
+    "chargingOutlets": false,
+    "crowding": "LOW",
+    "weeklyHours": {
+      "MONDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "20:00"
+      },
+      "TUESDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "20:00"
+      },
+      "WEDNESDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "20:00"
+      },
+      "THURSDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "20:00"
+      },
+      "FRIDAY": {
+        "closed": false,
+        "opens": "07:00",
+        "closes": "20:00"
+      },
+      "SATURDAY": {
+        "closed": true
+      },
+      "SUNDAY": {
+        "closed": true
+      }
+    },
+    "accessibleEntry": false,
+    "crowdingTimestamp": null,
+    "latitude": 49.262,
+    "longitude": -123.2491,
+    "noiseLevel": "MODERATE"
+  }
+]
